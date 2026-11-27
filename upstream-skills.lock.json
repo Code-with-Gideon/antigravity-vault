@@ -1,0 +1,126 @@
+{
+    "schemaVersion":  1,
+    "repoCount":  10,
+    "skills":  [
+                   {
+                       "scope":  "agents",
+                       "name":  "ui-ux-pro-max",
+                       "targetRelativePath":  ".agents\\skills\\ui-ux-pro-max",
+                       "remoteUrl":  "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill.git",
+                       "branch":  "main",
+                       "commitSha":  "28b3b8dee8c976df4fa3e94aed4e092ad43fcb03",
+                       "hasTrackedPatch":  false,
+                       "patchPath":  "",
+                       "hasUntrackedOverlay":  true,
+                       "untrackedOverlay":  "patches/agents/ui-ux-pro-max-untracked"
+                   },
+                   {
+                       "scope":  "claude",
+                       "name":  "humanizer",
+                       "targetRelativePath":  ".claude\\skills\\humanizer",
+                       "remoteUrl":  "https://github.com/blader/humanizer.git",
+                       "branch":  "main",
+                       "commitSha":  "9600f2b7241cb4eed6ad803abee5ea01d67fe8e4",
+                       "hasTrackedPatch":  false,
+                       "patchPath":  "",
+                       "hasUntrackedOverlay":  false,
+                       "untrackedOverlay":  ""
+                   },
+                   {
+                       "scope":  "gemini-config",
+                       "name":  "awesome-agent-skills",
+                       "targetRelativePath":  ".gemini\\config\\skills\\awesome-agent-skills",
+                       "remoteUrl":  "https://github.com/VoltAgent/awesome-agent-skills",
+                       "branch":  "main",
+                       "commitSha":  "c97eda5e3406670f3285c6bf9eb7639a7ecc03cc",
+                       "hasTrackedPatch":  false,
+                       "patchPath":  "",
+                       "hasUntrackedOverlay":  false,
+                       "untrackedOverlay":  ""
+                   },
+                   {
+                       "scope":  "gemini-config",
+                       "name":  "claudedesignskills",
+                       "targetRelativePath":  ".gemini\\config\\skills\\claudedesignskills",
+                       "remoteUrl":  "https://github.com/freshtechbro/claudedesignskills",
+                       "branch":  "main",
+                       "commitSha":  "1da73febff0c3e1dfefc07f8a5ef8f7d1dfdb6cd",
+                       "hasTrackedPatch":  false,
+                       "patchPath":  "",
+                       "hasUntrackedOverlay":  false,
+                       "untrackedOverlay":  ""
+                   },
+                   {
+                       "scope":  "gemini-config",
+                       "name":  "Deep-Research-skills",
+                       "targetRelativePath":  ".gemini\\config\\skills\\Deep-Research-skills",
+                       "remoteUrl":  "https://github.com/Weizhena/Deep-Research-skills",
+                       "branch":  "master",
+                       "commitSha":  "e5479f857f484cde13fe69d2f3ce8de7af193bc7",
+                       "hasTrackedPatch":  false,
+                       "patchPath":  "",
+                       "hasUntrackedOverlay":  false,
+                       "untrackedOverlay":  ""
+                   },
+                   {
+                       "scope":  "gemini-config",
+                       "name":  "gstack",
+                       "targetRelativePath":  ".gemini\\config\\skills\\gstack",
+                       "remoteUrl":  "https://github.com/garrytan/gstack",
+                       "branch":  "main",
+                       "commitSha":  "7c9df1c568a9ea745508f679a329332b2c338063",
+                       "hasTrackedPatch":  false,
+                       "patchPath":  "",
+                       "hasUntrackedOverlay":  false,
+                       "untrackedOverlay":  ""
+                   },
+                   {
+                       "scope":  "gemini-config",
+                       "name":  "humanizer-skill",
+                       "targetRelativePath":  ".gemini\\config\\skills\\humanizer-skill",
+                       "remoteUrl":  "https://github.com/Aboudjem/humanizer-skill",
+                       "branch":  "main",
+                       "commitSha":  "5bfc2ae4f4f5d01725d5a8ad5e230bb0b5472dde",
+                       "hasTrackedPatch":  false,
+                       "patchPath":  "",
+                       "hasUntrackedOverlay":  false,
+                       "untrackedOverlay":  ""
+                   },
+                   {
+                       "scope":  "gemini-config",
+                       "name":  "markitdown",
+                       "targetRelativePath":  ".gemini\\config\\skills\\markitdown",
+                       "remoteUrl":  "https://github.com/microsoft/markitdown",
+                       "branch":  "main",
+                       "commitSha":  "e144e0a2be95b34df17433bac904e635f2c5e551",
+                       "hasTrackedPatch":  false,
+                       "patchPath":  "",
+                       "hasUntrackedOverlay":  false,
+                       "untrackedOverlay":  ""
+                   },
+                   {
+                       "scope":  "gemini-config",
+                       "name":  "ponytail",
+                       "targetRelativePath":  ".gemini\\config\\skills\\ponytail",
+                       "remoteUrl":  "https://github.com/DietrichGebert/ponytail",
+                       "branch":  "main",
+                       "commitSha":  "14a0d79548d4de8fc2de95c1b94bb0de63a739d3",
+                       "hasTrackedPatch":  false,
+                       "patchPath":  "",
+                       "hasUntrackedOverlay":  false,
+                       "untrackedOverlay":  ""
+                   },
+                   {
+                       "scope":  "gemini-config",
+                       "name":  "senior-designer-skill",
+                       "targetRelativePath":  ".gemini\\config\\skills\\senior-designer-skill",
+                       "remoteUrl":  "https://github.com/sshahzaiib/senior-designer-skill",
+                       "branch":  "main",
+                       "commitSha":  "7103331faf4771ec53f800d5be055ccc19e29f05",
+                       "hasTrackedPatch":  false,
+                       "patchPath":  "",
+                       "hasUntrackedOverlay":  false,
+                       "untrackedOverlay":  ""
+                   }
+               ]
+}

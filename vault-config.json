@@ -1,0 +1,63 @@
+{
+  "vaultVersion": 1,
+  "owner": "Code-with-Gideon",
+  "maxFileSizeMB": 25,
+  "logRetentionDays": 90,
+  "defaultBranch": "main",
+  "pushRetries": 3,
+  "schedule": {
+    "taskName": "AntigravityVaultAutoSync",
+    "dailyTimes": ["13:00", "22:00"]
+  },
+  "sources": {
+    "geminiRulesFile": "GEMINI.md",
+    "geminiConfigDir": ".gemini\\config",
+    "geminiSkillsDir": ".gemini\\config\\skills",
+    "agentsSkillsDir": ".agents\\skills",
+    "agentsSkillLockFile": ".agents\\.skill-lock.json",
+    "claudeDir": ".claude",
+    "claudeSkillsDir": ".claude\\skills",
+    "claudePlansDir": ".claude\\plans",
+    "antigravityBrainDirs": [
+      ".gemini\\antigravity-cli\\brain",
+      ".gemini\\antigravity\\brain"
+    ],
+    "antigravityKnowledgeDirs": [
+      ".gemini\\antigravity-cli\\knowledge",
+      ".gemini\\antigravity\\knowledge"
+    ]
+  },
+  "excludeDirNames": [
+    ".git",
+    "node_modules",
+    "__pycache__",
+    ".venv",
+    "venv",
+    "dist",
+    "build",
+    ".next",
+    ".cache",
+    ".system_generated",
+    "tempmediaStorage"
+  ],
+  "excludeFilePatterns": [
+    "*.pyc",
+    "*.pyo",
+    ".env",
+    ".env.*",
+    "*.pem",
+    "*.key",
+    "*.p12",
+    "*.pfx",
+    "*.sqlite",
+    "*.sqlite3",
+    "*.db",
+    "*.db-wal",
+    "*.db-shm",
+    "*.log",
+    "*.tmp",
+    "*.bak",
+    "oauth_creds.json",
+    "google_accounts.json"
+  ]
+}

@@ -1,0 +1,38 @@
+# Local runtime logs and lockfiles
+logs/
+*.lock
+LAST_SYNC_STATUS.txt
+
+# Hard security blocklist (never allow credentials or secrets)
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+id_rsa*
+id_ed25519*
+oauth_creds.json
+google_accounts.json
+credentials.json
+*secret*.json
+*token*.json
+
+# Build artifacts, caches, and runtime databases
+node_modules/
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+.DS_Store
+Thumbs.db
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+*.log
+*.tmp
+*.bak

@@ -1,0 +1,22 @@
+{
+    "permissions":  {
+                        "allow":  [
+                                      "Bash(npm run *)",
+                                      "Bash(python -c \"import anthropic; print\\(\u0027anthropic\u0027, anthropic.__version__\\)\")",
+                                      "WebFetch(domain:erioluwa-olowoyo-portfolio.webflow.io)",
+                                      "WebSearch",
+                                      "PowerShell(Test-Path *)",
+                                      "PowerShell(Get-Command *)",
+                                      "WebFetch(domain:ng.linkedin.com)",
+                                      "PowerShell(Out-Null *)",
+                                      "Bash(xargs -I{} echo \"READY: {} bytes\")",
+                                      "PowerShell(python3 -c \"import sys; print\\(sys.version\\); import pypdf; print\\(\u0027pypdf\u0027, pypdf.__version__\\)\" 2\u003e\u00261; Write-Output \"---\"; python3 -c \"import pdfplumber; print\\(\u0027pdfplumber\u0027, pdfplumber.__version__\\)\" 2\u003e\u00261; Write-Output \"---\"; python3 -c \"import fitz; print\\(\u0027pymupdf\u0027, fitz.__version__\\)\" 2\u003e\u00261)",
+                                      "PowerShell(python3 -m pip install pypdf --quiet --disable-pip-version-check 2\u003e\u00261 | Select-Object -Last 3)",
+                                      "PowerShell(python3 -c \"from pypdf import PdfReader; r = PdfReader\\(r\u0027C:\\\\Users\\\\HP\\\\Documents\\\\CV.pdf\u0027\\); print\\(f\u0027PAGES: {len\\(r.pages\\)}\u0027\\); [print\\(f\u0027\\\\n===PAGE {i+1}===\\\\n\u0027 + p.extract_text\\(\\)\\) for i,p in enumerate\\(r.pages\\)]\")",
+                                      "WebFetch(domain:github.com)",
+                                      "Bash(npx --yes tsc --noEmit)",
+                                      "WebFetch(domain:drive.google.com)",
+                                      "PowerShell(Get-ChildItem *)"
+                                  ]
+                    }
+}
