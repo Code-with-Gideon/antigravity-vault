@@ -1,0 +1,26 @@
+{
+    "plugins":  {
+                    "data-agent-kit-plugin":  {
+                                                  "enabled":  false,
+                                                  "installedFrom":  {
+                                                                        "id":  "antigravity-plugins-official/plugin/data-agent-kit-plugin",
+                                                                        "marketplace":  "antigravity-plugins-official",
+                                                                        "version":  "1.3.0"
+                                                                    }
+                                              },
+                    "googlecloudtools.datacloud_telemetry":  {
+                                                                 "enabled":  false
+                                                             },
+                    "swarm":  {
+                                  "enabled":  true
+                              }
+                },
+    "userSettings":  {
+                         "agentSoundVolume":  100,
+                         "browserJsExecutionPolicy":  "BROWSER_JS_EXECUTION_POLICY_TURBO",
+                         "enableSoundsForSpecialEvents":  true,
+                         "permissionGrantsV2Migrated":  true,
+                         "remoteControlHostname":  "gideon-fading-comet",
+                         "sandboxEnabledAtV2Migration":  false
+                     }
+}
