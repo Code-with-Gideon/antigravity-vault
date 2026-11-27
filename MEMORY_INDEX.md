@@ -17,9 +17,8 @@ This file is your permanent, portable studio brain. Keep high-value decisions, a
 - **Custom / Local Skills (stored directly in `skills/`):**
   - Antigravity global skills: `my-super-studio`, `academic`, `media-scraper`, `markdown-doc-studio`, `senior-fullstack-designer`, `research-en`, `research-zh`, `research-codex-en`, `research-codex-zh`.
   - Agent workspace skills: `banner-design`, `brand`, `design`, `design-system`, `frontend-design`, `gsap-*`, `markdown-doc-studio`, `slides`, `ui-styling`.
-  - Claude skills: `humanizer`.
 - **Third-Party Upstream Git Skills (tracked via `upstream-skills.lock.json` + local overlays in `patches/`):**
-  - `gstack`, `markitdown`, `claudedesignskills`, `Deep-Research-skills`, `ponytail`, `humanizer-skill`, `awesome-agent-skills`, `senior-designer-skill`, `ui-ux-pro-max`.
+  - `gstack`, `markitdown`, `claudedesignskills`, `Deep-Research-skills`, `ponytail`, `humanizer-skill`, `awesome-agent-skills`, `senior-designer-skill`, `ui-ux-pro-max`, and Claude `humanizer` (`blader/humanizer`).
 
 ## Local Secrets Checklist (Re-Enter Manually on a New Device)
 Secrets are intentionally never backed up to GitHub. When setting up a fresh laptop, re-authenticate or re-enter these locally:

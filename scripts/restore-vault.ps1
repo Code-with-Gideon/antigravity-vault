@@ -52,7 +52,7 @@ function Invoke-GitRun {
 function Copy-TreeAdditive {
     param([string]$Source, [string]$Destination)
     if (-not (Test-Path -LiteralPath $Source)) { return 0 }
-    $files = Get-ChildItem -LiteralPath $Source -Recurse -File -Force
+    $files = @(Get-ChildItem -LiteralPath $Source -Recurse -File -Force -ErrorAction SilentlyContinue)
     $count = 0
     foreach ($f in $files) {
         $rel = $f.FullName.Substring($Source.Length).TrimStart('\')
@@ -108,7 +108,7 @@ $skillMappings = @(
 
 foreach ($m in $skillMappings) {
     if (Test-Path -LiteralPath $m.Src) {
-        $dirs = Get-ChildItem -LiteralPath $m.Src -Directory -Force
+        $dirs = @(Get-ChildItem -LiteralPath $m.Src -Directory -Force -ErrorAction SilentlyContinue)
         $totalFiles = 0
         foreach ($d in $dirs) {
             $totalFiles += Copy-TreeAdditive -Source $d.FullName -Destination (Join-Path $m.Dst $d.Name)

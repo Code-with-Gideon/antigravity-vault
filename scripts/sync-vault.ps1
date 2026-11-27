@@ -425,7 +425,7 @@ try {
         $activePatchFiles = New-Object System.Collections.Generic.HashSet[string]([System.StringComparer]::OrdinalIgnoreCase)
         $activeOverlayDirs = New-Object System.Collections.Generic.HashSet[string]([System.StringComparer]::OrdinalIgnoreCase)
 
-        $childDirs = Get-ChildItem -LiteralPath $srcRoot -Directory -Force -ErrorAction SilentlyContinue
+        $childDirs = @(Get-ChildItem -LiteralPath $srcRoot -Directory -Force -ErrorAction SilentlyContinue)
         foreach ($dir in $childDirs) {
             $skillName = $dir.Name
             $gitMarker = Join-Path $dir.FullName '.git'
@@ -683,7 +683,7 @@ try {
             exit 2
         }
 
-        $changedCount = ($statusRes.StdOut -split "`r?`n" | Where-Object { -not [string]::IsNullOrWhiteSpace($_) }).Count
+        $changedCount = @($statusRes.StdOut -split "`r?`n" | Where-Object { -not [string]::IsNullOrWhiteSpace($_) }).Count
         $commitMsg = "vault-sync: {0} ({1} change(s) on {2})" -f (Get-Date -Format 'yyyy-MM-dd HH:mm'), $changedCount, $env:COMPUTERNAME
 
         $commitRes = Invoke-Git -WorkingDirectory $VaultRoot -Arguments ("commit -m `"{0}`"" -f $commitMsg)
