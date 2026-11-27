@@ -88,7 +88,7 @@ try {
 
     $stagedFiles = @()
     if (-not [string]::IsNullOrWhiteSpace($stagedRes.StdOut)) {
-        $stagedFiles = $stagedRes.StdOut -split "`r?`n" | Where-Object { -not [string]::IsNullOrWhiteSpace($_) }
+        $stagedFiles = @($stagedRes.StdOut -split "`r?`n" | Where-Object { -not [string]::IsNullOrWhiteSpace($_) })
     }
 
     $maxBytes = [int64]$MaxFileSizeMB * 1MB
@@ -176,6 +176,6 @@ try {
     exit 0
 }
 catch {
-    Write-Error "Secret scanner error: $($_.Exception.Message)"
+    Write-Output "SECRET_SCAN_ERROR: $($_.Exception.Message)"
     exit 1
 }

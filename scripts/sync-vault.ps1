@@ -453,7 +453,7 @@ try {
 
                     $untrackedRes = Invoke-Git -WorkingDirectory $dir.FullName -Arguments '-c safe.directory=* -c core.quotepath=false ls-files --others --exclude-standard'
                     if ($untrackedRes.ExitCode -eq 0 -and -not [string]::IsNullOrWhiteSpace($untrackedRes.StdOut)) {
-                        $untrackedList = $untrackedRes.StdOut -split "`r?`n" | Where-Object { -not [string]::IsNullOrWhiteSpace($_) }
+                        $untrackedList = @($untrackedRes.StdOut -split "`r?`n" | Where-Object { -not [string]::IsNullOrWhiteSpace($_) })
                         $overlayDirName = "$skillName-untracked"
                         $overlayDst = Join-Path $patchScopeRoot $overlayDirName
                         if (Test-Path -LiteralPath $overlayDst) {
