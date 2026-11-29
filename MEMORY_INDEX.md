@@ -15,7 +15,7 @@ This file is your permanent, portable studio brain. Keep high-value decisions, a
 
 ## Active Skill Inventory Strategy
 - **Custom / Local Skills (stored directly in `skills/`):**
-  - Antigravity global skills: `my-super-studio`, `academic`, `media-scraper`, `markdown-doc-studio`, `senior-fullstack-designer`, `research-en`, `research-zh`, `research-codex-en`, `research-codex-zh`.
+  - Antigravity global skills: `my-super-studio`, `ship-it`, `academic`, `media-scraper`, `markdown-doc-studio`, `senior-fullstack-designer`, `research-en`, `research-zh`, `research-codex-en`, `research-codex-zh`.
   - Agent workspace skills: `banner-design`, `brand`, `design`, `design-system`, `frontend-design`, `gsap-*`, `markdown-doc-studio`, `slides`, `ui-styling`.
 - **Third-Party Upstream Git Skills (tracked via `upstream-skills.lock.json` + local overlays in `patches/`):**
   - `gstack`, `markitdown`, `claudedesignskills`, `Deep-Research-skills`, `ponytail`, `humanizer-skill`, `awesome-agent-skills`, `senior-designer-skill`, `ui-ux-pro-max`, and Claude `humanizer` (`blader/humanizer`).
