@@ -1,0 +1,162 @@
+Student ID: 1376251039 | Name: Erioluwa Gideon Olowoyo
+Project 3: Student Academic Records and Performance Analytics System
+No saved binary file at 'data/students.bin'. Starting with an empty registry.
+
+Student Academic Records and Analytics Menu
+1.  Register a new student
+2.  Display all registered students
+3.  View detailed student information
+4.  Update student information
+5.  Delete a student record
+6.  Add a course to a student
+7.  Update marks for a course
+8.  Display a student's academic performance
+9.  Search students (ID, name, or programme)
+10. Sort students (manual sort)
+11. Generate academic performance summary report
+12. Save / export records (Binary or CSV)
+13. Load / import records (Binary or CSV)
+14. Load sample academic dataset (5 students)
+0.  Save and Exit
+Choice (0-14): Seeded 5 sample student(s). Total students: 5.
+
+Student Academic Records and Analytics Menu
+1.  Register a new student
+2.  Display all registered students
+3.  View detailed student information
+4.  Update student information
+5.  Delete a student record
+6.  Add a course to a student
+7.  Update marks for a course
+8.  Display a student's academic performance
+9.  Search students (ID, name, or programme)
+10. Sort students (manual sort)
+11. Generate academic performance summary report
+12. Save / export records (Binary or CSV)
+13. Load / import records (Binary or CSV)
+14. Load sample academic dataset (5 students)
+0.  Save and Exit
+Choice (0-14): 
+ID       Full Name                Programme                    Year  Courses  Avg %   
+-------------------------------------------------------------------------------------
+1001     Amina Uwimana            Software Engineering         2     2         87.33%
+1002     Chinedu Okafor           Computer Engineering         3     2         70.50%
+1003     Grace Mensah             Software Engineering         2     2         92.00%
+1004     Tariq El-Amin            Computer Science             1     2         42.00%
+1005     Nadia Kamau              Computer Engineering         2     2         81.50%
+Total registered students: 5
+
+Student Academic Records and Analytics Menu
+1.  Register a new student
+2.  Display all registered students
+3.  View detailed student information
+4.  Update student information
+5.  Delete a student record
+6.  Add a course to a student
+7.  Update marks for a course
+8.  Display a student's academic performance
+9.  Search students (ID, name, or programme)
+10. Sort students (manual sort)
+11. Generate academic performance summary report
+12. Save / export records (Binary or CSV)
+13. Load / import records (Binary or CSV)
+14. Load sample academic dataset (5 students)
+0.  Save and Exit
+Choice (0-14): 
+Sort Students By:
+1. Student ID
+2. Student Name (alphabetically)
+3. Overall Academic Average
+4. Programme of Study
+Option (1-4): Sorted 5 students by Overall Academic Average (highest first).
+
+ID       Full Name                Programme                    Year  Courses  Avg %   
+-------------------------------------------------------------------------------------
+1003     Grace Mensah             Software Engineering         2     2         92.00%
+1001     Amina Uwimana            Software Engineering         2     2         87.33%
+1005     Nadia Kamau              Computer Engineering         2     2         81.50%
+1002     Chinedu Okafor           Computer Engineering         3     2         70.50%
+1004     Tariq El-Amin            Computer Science             1     2         42.00%
+Total registered students: 5
+
+Student Academic Records and Analytics Menu
+1.  Register a new student
+2.  Display all registered students
+3.  View detailed student information
+4.  Update student information
+5.  Delete a student record
+6.  Add a course to a student
+7.  Update marks for a course
+8.  Display a student's academic performance
+9.  Search students (ID, name, or programme)
+10. Sort students (manual sort)
+11. Generate academic performance summary report
+12. Save / export records (Binary or CSV)
+13. Load / import records (Binary or CSV)
+14. Load sample academic dataset (5 students)
+0.  Save and Exit
+Choice (0-14): 
+Academic Performance Summary Report
+-------------------------------------------------------------
+Total Registered Students   : 5
+Total Registered Courses    : 10
+Overall Cohort Performance  : 74.82% (weighted marks/max)
+Highest Student Average     : Grace Mensah (ID 1003) - 92.00%
+Lowest Student Average      : Tariq El-Amin (ID 1004) - 42.00%
+Passing Students (>= 50%)   : 4 / 5 graded
+Failing Students (< 50%)    : 1 / 5 graded
+
+Average Performance Per Course:
+  Code         Course Name                    Students    Average
+  CS204        Data Structures                       2     90.00%
+  CS210        Operating Systems                     2     87.50%
+  CS201        Low-Level C Programming               3     67.00%
+  EE301        Embedded Systems                      2     74.00%
+  MT102        Discrete Mathematics                  1     44.00%
+
+Students by Programme of Study:
+  Software Engineering                 : 2 student(s)
+  Computer Engineering                 : 2 student(s)
+  Computer Science                     : 1 student(s)
+
+Student Academic Records and Analytics Menu
+1.  Register a new student
+2.  Display all registered students
+3.  View detailed student information
+4.  Update student information
+5.  Delete a student record
+6.  Add a course to a student
+7.  Update marks for a course
+8.  Display a student's academic performance
+9.  Search students (ID, name, or programme)
+10. Sort students (manual sort)
+11. Generate academic performance summary report
+12. Save / export records (Binary or CSV)
+13. Load / import records (Binary or CSV)
+14. Load sample academic dataset (5 students)
+0.  Save and Exit
+Choice (0-14): 
+Save / Export Format:
+1. Binary File (default: data/students.bin)
+2. CSV File (default: data/students_export.csv)
+Select format (1-2): Enter path (press Enter for data/students_export.csv): Exported 5 student record(s) cleanly to CSV 'data/students_export.csv'.
+
+Student Academic Records and Analytics Menu
+1.  Register a new student
+2.  Display all registered students
+3.  View detailed student information
+4.  Update student information
+5.  Delete a student record
+6.  Add a course to a student
+7.  Update marks for a course
+8.  Display a student's academic performance
+9.  Search students (ID, name, or programme)
+10. Sort students (manual sort)
+11. Generate academic performance summary report
+12. Save / export records (Binary or CSV)
+13. Load / import records (Binary or CSV)
+14. Load sample academic dataset (5 students)
+0.  Save and Exit
+Choice (0-14): 
+Saved 5 record(s) to 'data/students.bin'.
+Freed all student and course allocations. Exiting.

@@ -1,58 +1,71 @@
-# Cue Brain HUD Walkthrough
+# Cue v2, Shared Brain Hub & Pilot Walkthrough (Stages 1 & 2 Complete)
 
-Your `cue` desktop HUD at `C:\Users\HP\cue` has been upgraded from a generic meeting assistant into a personalized overlay that reads from Antigravity's brain sessions, your curated memory playbooks, and a continuous screen watcher built for quizzes, lectures, pair debugging, client calls, and meetings.
+Both Stage 1 polish (`C:\Users\HP\cue`) and Stage 2 (`C:\Users\HP\agy-brain-hub` + `C:\Users\HP\pilot`) are built, wired together, and verified.
 
-## The Big Picture (Sayed Protocol)
+## How Everything Fits Together (Simple Picture)
 
-Think of the upgrade like hiring a sharp co-pilot who carries two things:
+Think of your desktop setup now as a team working off one shared whiteboard:
 
-1. **A curated binder (`src/brain-memory.js` + `memory/*.md`):** Instead of starting every call or quiz from zero, the app pulls only the most relevant snippets from Antigravity's recent brain sessions (`~/.gemini/antigravity-cli/brain/`), your `GEMINI.md` rules, your selected markdown playbooks, and any pinned notes you type in Settings. Everything is scored locally in pure Node.js and capped to a strict `3200`-character budget so cloud requests stay fast and focused.
-2. **A motion-detector camera (`src/screen-watcher.js`):** Rather than waiting for microphone audio or manual clicks, a background loop inspects screen thumbnails on an interval (`1500ms` to `10000ms`, default `2500ms`), uses a 64-bit perceptual hash (`hashRGBA` + `shouldEmitSlide` from `src/slides.js`) with a 2-frame debounce and configurable cooldown (`4500ms` default), and keeps a fresh screenshot cached in memory. When a quiz slide or stack trace settles on screen, Cue can auto-answer or respond instantly on your prompt.
+1. **The Shared Whiteboard (`C:\Users\HP\.agy-brain-hub` + [agy-brain-hub](file:///C:/Users/HP/agy-brain-hub/index.js)):** Every time you ask Cue a question or walk through a form in Pilot, a compact summary gets pinned to `sessions.jsonl`, distilled into `shared-memory.md` and `agy-sync-summary.md`, and served over a local token-protected API on `127.0.0.1:48219`. Antigravity CLI's own `conversation_summaries.db` is kept strictly read-only so nothing can corrupt your AGY history, while Cue, Pilot, and any future app you build share one live memory pool and one reusable user/form profile (`profile.md`).
+2. **Cue v2 ([C:\Users\HP\cue](file:///C:/Users/HP/cue/main.js)):** Fixed to always launch at a predictable anchored spot on your primary screen (`Top center` by default, changeable in **Settings -> Display**), with safe drag clamping across monitors, double-click drag handle or `Ctrl+Shift+0` snap-back, and automatic sync into the Shared Brain Hub.
+3. **Pilot ([C:\Users\HP\pilot](file:///C:/Users/HP/pilot/main.js)):** Your on-demand guided form & app assistant (`$0/hr` when idle). Launches fixed at `Top right` (so it sits cleanly beside Cue without overlapping). When you open a form or unfamiliar app and start a guide (or press `Alt+Space` to speak), Pilot inspects the foreground app with Windows UI Automation, draws a full-screen click-through **Visual Spotlight** ring over the exact control, talks you through the step out loud like Google Assistant / Siri, and offers safe **Point** and **Confirm & Click** mouse assist with instant `Esc` and physical mouse-movement (`>40px`) abort.
 
-## What Changed
+---
 
-### 1. Memory Playbooks (`C:\Users\HP\cue\memory\`)
-Four starter playbooks are loaded automatically and toggleable individually inside Settings -> `Brain`:
-- [01-identity-and-projects.md](file:///C:/Users/HP/cue/memory/01-identity-and-projects.md): Engineering profile, tech stack notes, and communication rules.
-- [02-quiz-and-classes.md](file:///C:/Users/HP/cue/memory/02-quiz-and-classes.md): CS, networking, database, and complexity cheat sheet for quizzes and lectures.
-- [03-client-calls-and-meetings.md](file:///C:/Users/HP/cue/memory/03-client-calls-and-meetings.md): Consulting discovery, scope control, and objection handling.
-- [04-pair-debugging-playbook.md](file:///C:/Users/HP/cue/memory/04-pair-debugging-playbook.md): Live debugging checklist for stack traces, race conditions, UI issues, and HTTP failures.
+## What Was Built & Updated
 
-### 2. Brain Memory Engine ([src/brain-memory.js](file:///C:/Users/HP/cue/src/brain-memory.js))
-- `scanAntigravityBrain(brainDir, maxSessions)`: Safely reads markdown artifacts, `.metadata.json` summaries, and `.system_generated/logs/transcript.jsonl` user prompts, wrapping filesystem calls in `try/catch` so permission-locked or malformed session folders never crash the HUD.
-- `loadMemoryPlaybooks(memoryDir, globalRulesPath)`: Loads markdown playbooks in `memory/` plus `C:\Users\HP\GEMINI.md`.
-- `retrieveBrainContext(...)`: Applies mode affinity boosts (`quiz`/`lecture` boost `02-quiz-and-classes`, `debug` boosts `04-pair-debugging-playbook`, `client`/`say` boost `03-client-calls-and-meetings`, `assist` boosts `01-identity-and-projects`), enforces `selectedPlaybookIds` / `selectedSessionIds` filters, prioritizes `customMemoryText`, and skips `leetcode` mode cleanly.
+### 1. Cue v2 Fixed Anchor & Shared Hub Sync (`C:\Users\HP\cue`)
+- **[src/window-position.js](file:///C:/Users/HP/cue/src/window-position.js) & [main.js](file:///C:/Users/HP/cue/main.js):** Cue now launches deterministically at a fixed anchor (`top-center`, `top-right`, or `top-left`) inside the primary display's `workArea` instead of restoring stale or off-screen coordinates. Dragging is clamped cleanly across connected displays so the toolbar stays reachable, and double-clicking the drag handle or pressing `Ctrl+Shift+0` snaps Cue right back to its anchor.
+- **[renderer/index.html](file:///C:/Users/HP/cue/renderer/index.html) & [renderer/renderer.js](file:///C:/Users/HP/cue/renderer/renderer.js):** Added **Launch position** anchor selector + **Snap now** button under **Settings -> Display**, and wired Cue's answers (non-leetcode) to read from and append synced summaries into `C:\Users\HP\.agy-brain-hub`.
 
-### 3. Continuous Auto-Screen Watcher ([src/screen-watcher.js](file:///C:/Users/HP/cue/src/screen-watcher.js))
-- Runs independently of audio capture so quizzes and code editors work even when no call audio is active.
-- `clampWatcherConfig`: Bounds `intervalMs` (`1500`..`10000`, default `2500`), `threshold` (`1`..`20`, default `4`), `cooldownMs` (`2000`..`30000`, default `4500`), and validates `watchMode` (`quiz`, `lecture`, `debug`, `client`, `assist`).
-- `createScreenWatcher`: Debounces visual transitions across `REQUIRED_STABLE_FRAMES` (`2`), resets stability state cleanly after each emitted change so subsequent transitions still require 2 frames, enforces cooldown gating before auto-triggering, and caches fresh full-resolution captures for `getFreshScreen(maxAgeMs)`.
+### 2. Shared Synced Brain Hub (`C:\Users\HP\agy-brain-hub` -> `C:\Users\HP\.agy-brain-hub`)
+- **[src/hub-store.js](file:///C:/Users/HP/agy-brain-hub/src/hub-store.js):** Append-only `sessions.jsonl`, atomic writes (`tmp` + `rename`) for `shared-memory.md`, `agy-sync-summary.md`, `app-guides.json`, and `profile.md`, plus debounced `fs.watch` live change notifications.
+- **[src/agy-bridge.js](file:///C:/Users/HP/agy-brain-hub/src/agy-bridge.js):** Read-only Antigravity CLI `conversation_summaries.db` + brain artifact scanner (`node:sqlite` with system Node subprocess fallback for Electron) merged with cross-app hub logs, saved guides, and shared form profile notes.
+- **[src/local-api.js](file:///C:/Users/HP/agy-brain-hub/src/local-api.js):** Token-protected loopback HTTP JSON API (`127.0.0.1:48219`, token stored in `C:\Users\HP\.agy-brain-hub\hub-token`) with `/health`, `/memory/search`, `/memory/log`, `/context/active`, `/guides`, and `/profile` so any future Flutter, Python, web, or Node app in your pool can plug straight into the same synced brain.
 
-### 4. Arena Modes, Cloud Tier & Electron Wiring
-- **[src/prompts.js](file:///C:/Users/HP/cue/src/prompts.js) & [src/context.js](file:///C:/Users/HP/cue/src/context.js):** Added `quiz`, `lecture`, `debug`, and `client` modes (`needsScreen: true`, rolling transcript windows `quiz: 6`, `lecture: 10`, `debug: 10`, `client: 14`).
-- **[src/store.js](file:///C:/Users/HP/cue/src/store.js):** Defaulted `smart: true` so Cue picks your configured cloud provider's smart model automatically instead of weak local fallback, and persisted `brainMemory` + `screenWatcher` settings while keeping upstream Anthropic/Gemini model ID checks intact.
-- **[main.js](file:///C:/Users/HP/cue/main.js) & [preload.js](file:///C:/Users/HP/cue/preload.js):** Exposed `brainState`, `brainRefresh`, `watcherToggle`, `watcherState`, and IPC listeners (`watcher:state`, `watcher:triggered`, `brain:state`). Updated `runFeature(mode, userText, preCapturedImageDataUrl)` to reuse cached watcher frames and inject `retrieveBrainContext`. Registered global shortcuts:
-  - `Ctrl+Shift+Q`: Quiz mode (solve on screen)
-  - `Ctrl+Shift+D`: Debug mode (live pair-debugging analysis)
-  - `Ctrl+Shift+W`: Toggle Continuous Screen Watcher on/off
-- **[renderer/index.html](file:///C:/Users/HP/cue/renderer/index.html), [renderer/icons.js](file:///C:/Users/HP/cue/renderer/icons.js), [renderer/styles.css](file:///C:/Users/HP/cue/renderer/styles.css), [renderer/renderer.js](file:///C:/Users/HP/cue/renderer/renderer.js):** Added the toolbar `#watch-btn` toggle, `#brain-badge` indicator, 4 new action pills (`quiz`, `lecture`, `debug`, `client`), and the `Brain` Settings tab for picking playbooks, Antigravity sessions, pinned memory notes, and watcher interval/auto-respond controls. Also ensured `updateTranscriptInterim` and `saveSettings().catch` ordering matches `verify.js`.
+### 3. Pilot On-Demand Voice & Screen Guide (`C:\Users\HP\pilot`)
+- **[src/store.js](file:///C:/Users/HP/pilot/src/store.js) & [src/window-position.js](file:///C:/Users/HP/pilot/src/window-position.js):** Auto-imports your existing API key read-only from Cue's `cue-data.json` on first run if Pilot's own key is empty, and launches at a fixed `top-right` anchor (`Ctrl+Alt+0` or double-click drag handle to snap back).
+- **[src/uia-inspector.ps1](file:///C:/Users/HP/pilot/src/uia-inspector.ps1) & [src/uia-bridge.js](file:///C:/Users/HP/pilot/src/uia-bridge.js):** Real Windows `UIAutomationClient` inspector extracting foreground app controls (`Button`, `Edit`, `ComboBox`, `CheckBox`, `RadioButton`, `Hyperlink`, `TabItem`, `MenuItem`, `ListItem`) with DPI-aware coordinate normalization for both overlay DIPs and physical cursor pixels.
+- **[src/spotlight-overlay.js](file:///C:/Users/HP/pilot/src/spotlight-overlay.js) & [renderer/overlay.html](file:///C:/Users/HP/pilot/renderer/overlay.html):** Full-screen transparent, click-through overlay rendering Warm Amber spotlight rings, step badges, and callouts directly over the target control (and red manual-only highlights on sensitive controls).
+- **[src/mouse-agent.js](file:///C:/Users/HP/pilot/src/mouse-agent.js) & [src/mouse-driver.ps1](file:///C:/Users/HP/pilot/src/mouse-driver.ps1):** Smooth eased cursor glide (`SetCursorPos`) + optional confirmed left click with hard safety blocks on password inputs, payment/checkout controls, destructive delete actions, and Windows Admin/UAC prompts; instant abort via `Esc` during movement or physical mouse nudge `> 40px`.
+- **[src/skill-loader.js](file:///C:/Users/HP/pilot/src/skill-loader.js) & `C:\Users\HP\pilot\skills\*.md`:** Attached **28 live skills** (`5` built-in Pilot coaching skills: `Form & Application Coach`, `New App Tutor`, `Design & Creative Studio Guide`, `Dev & Debugging Mentor`, `Everyday Desktop Helper` + `23` read-only installed Antigravity skills from `~/.gemini/config/skills` and `~/.agents/skills`). Pilot auto-matches the active window and what you say, or lets you pin any skill from the top toolbar (`Auto Skill` pill).
+- **[renderer/voice-recorder.js](file:///C:/Users/HP/pilot/renderer/voice-recorder.js), [renderer/voice-speaker.js](file:///C:/Users/HP/pilot/renderer/voice-speaker.js), [src/llm.js](file:///C:/Users/HP/pilot/src/llm.js) & [src/guide-engine.js](file:///C:/Users/HP/pilot/src/guide-engine.js):** Replaced the clunky transcribe -> paste -> Start flow with a **hands-free Live Talk conversation loop** ("parent guiding a child"). Click **Talk** (or press `Alt+Space`) once and speak naturally: local RMS Voice Activity Detection stays `$0/hr` during silence, automatically detects when you pause (`~1.15s`), sends your voice + current screenshot + UIA controls + matched skills in **one single multimodal Gemini call**, speaks back warmly with visual landmarks, and automatically resumes listening (`420ms` echo guard) once Pilot finishes speaking. Press `Alt+Space` anytime to interrupt Pilot mid-sentence.
+- **[scripts/ensure-electron-acls.js](file:///C:/Users/HP/pilot/scripts/ensure-electron-acls.js):** Automatically applies Windows `RX` sandbox ACLs to `node_modules\electron\dist` on `postinstall` so Pilot never hits the Electron GPU crash.
+
+---
 
 ## Verification Results
 
-All checks below ran cleanly after the final edit:
+All automated suites passed with zero failures:
 
-1. **Syntax Checks (`node --check`):** Passed with exit code `0` on `src/brain-memory.js`, `src/screen-watcher.js`, `src/prompts.js`, `src/store.js`, `preload.js`, `main.js`, and `renderer/renderer.js`.
-2. **UI & Renderer Verifier (`node verify.js`):** `All checks passed: true` (5/5 checks passed, exit code `0`).
-3. **Full Test Suite (`npm test`):** `tests 300`, `pass 300`, `fail 0` (`1568.18ms`), including the baseline 290 tests and 10 new tests in [test/brain-memory.test.js](file:///C:/Users/HP/cue/test/brain-memory.test.js) and [test/screen-watcher.test.js](file:///C:/Users/HP/cue/test/screen-watcher.test.js).
-4. **Zero Em-Dash Audit:** `Select-String` across `memory/*.md`, `src/brain-memory.js`, `src/screen-watcher.js`, `test/brain-memory.test.js`, `test/screen-watcher.test.js`, `preload.js`, `renderer/icons.js`, `renderer/styles.css`, `src/context.js`, and `src/store.js` reported `EmDashHits: 0`.
+1. **Shared Brain Hub (`C:\Users\HP\agy-brain-hub`):** `npm test` -> `2` passed, `0` failed; initialized live hub directory at `C:\Users\HP\.agy-brain-hub`.
+2. **Cue v2 (`C:\Users\HP\cue`):** `node verify.js` -> `5/5` (`All checks passed: true`); `npm test` -> `312` passed, `0` failed (including fixed launch anchor and multi-monitor drag clamping tests in [test/window-position.test.js](file:///C:/Users/HP/cue/test/window-position.test.js)).
+3. **Pilot (`C:\Users\HP\pilot`):**
+   - Installed `140` packages and applied Windows Electron sandbox ACLs (`ELECTRON_EXE_EXISTS: true`, `SDKS_OK: true`).
+   - `node --check` passed on all 18 JS files; PowerShell AST parser reported `0` syntax errors on `uia-inspector.ps1` and `mouse-driver.ps1`.
+   - `npm test` -> `8` passed, `0` failed (`156.15ms`), verifying fixed dock positioning, 125% DPI UIA coordinate normalization, safety hard-blocks (passwords/payments/delete), Confirm-Before-Click, `>40px` drift abort, skill auto-matching (`28` discovered skills: `5` Pilot + `23` AGY), single-shot multimodal audio + multi-turn conversation, Cue key fallback, zero emojis, and zero em-dashes.
 
-## Next Step to Run Live
+---
 
-Launch the app from `C:\Users\HP\cue`:
+## How to Launch & Use Live
 
+**Launch Cue v2 (fixed Top-Center):**
 ```powershell
 cd C:\Users\HP\cue
 npm start
 ```
 
-Open Settings -> API Keys to add your preferred cloud key (such as Anthropic, Gemini, or OpenAI, since Smart cloud mode is enabled by default), then open Settings -> `Brain` to pick which Antigravity sessions and playbooks Cue draws from. Interactive Electron window launch and live API requests were not executed inside this CLI test pass and will use your configured API key on first run.
+**Launch Pilot (fixed Top-Right, sits cleanly beside Cue):**
+```powershell
+cd C:\Users\HP\pilot
+npm start
+```
+
+### Key Pilot Controls & Shortcuts
+- **Hands-free Live Talk (`Alt+Space` or Talk button):** Click **Talk** once and talk like you are sitting next to a coach. Pause for ~1 second and Pilot looks at your screen, highlights the exact control, talks back, and automatically listens again after speaking.
+- **Interrupt / Barge-in (`Alt+Space`):** Cuts off Pilot mid-sentence and immediately listens to your follow-up question.
+- **Skills (`Auto Skill` pill in top bar):** Auto-selects the right coaching skill for the app on screen (e.g. `Form Coach`, `Design Guide`, `App Tutor`, plus your 23 Antigravity skills) or lets you pin one manually.
+- **Voice shortcuts during guidance:** Just say `"point at it"`, `"click it"`, `"next"`, or `"we're done"`.
+- **Snap dock back to fixed corner:** Double-click the drag dots or press `Ctrl+Alt+0` (`Ctrl+Shift+0` in Cue).
+- **Emergency stop:** Press `Esc` during any mouse move, nudge your mouse `> 40px`, or press `Ctrl+Shift+Esc`.
+- **Fill forms faster:** Open Pilot **Settings -> Brain** and paste your reusable bio/links/education into **Shared User & Form Profile** (saved once to `C:\Users\HP\.agy-brain-hub\profile.md` and shared automatically with Cue and future apps).

@@ -509,7 +509,19 @@ try {
                         }
                     }
                 } else {
-                    Write-Log -Level 'WARN' -Message "Git diff check skipped for $($sc.Scope)/$skillName (restricted context); lockfile URL/SHA preserved."
+                    Write-Log -Level 'WARN' -Message "Git diff check skipped for $($sc.Scope)/$skillName (restricted context); lockfile URL/SHA and existing patches preserved."
+                    $existingPatch = Join-Path $patchScopeRoot ("$skillName.patch")
+                    if (Test-Path -LiteralPath $existingPatch -PathType Leaf) {
+                        $hasTrackedPatch = $true
+                        $patchRelPath = "patches/$($sc.Scope)/$skillName.patch"
+                        [void]$activePatchFiles.Add("$skillName.patch")
+                    }
+                    $existingOverlay = Join-Path $patchScopeRoot ("$skillName-untracked")
+                    if (Test-Path -LiteralPath $existingOverlay -PathType Container) {
+                        $hasUntrackedOverlay = $true
+                        $overlayRelPath = "patches/$($sc.Scope)/$skillName-untracked"
+                        [void]$activeOverlayDirs.Add("$skillName-untracked")
+                    }
                 }
 
                 $upstreamLock.Add([PSCustomObject]@{

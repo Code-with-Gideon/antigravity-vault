@@ -57,8 +57,8 @@
                        "remoteUrl":  "https://github.com/Weizhena/Deep-Research-skills",
                        "branch":  "master",
                        "commitSha":  "e5479f857f484cde13fe69d2f3ce8de7af193bc7",
-                       "hasTrackedPatch":  false,
-                       "patchPath":  "",
+                       "hasTrackedPatch":  true,
+                       "patchPath":  "patches/gemini-config/Deep-Research-skills.patch",
                        "hasUntrackedOverlay":  false,
                        "untrackedOverlay":  ""
                    },

@@ -1,0 +1,194 @@
+Student ID: 1376251039
+Project: Dynamic IoT Event Monitoring and Callback Engine
+Custom Callback: sensor_drift_detector
+
+Initialized 5 devices on heap (340 bytes).
+
+Menu
+1. Register a new device
+2. Display all registered devices
+3. Remove a device by ID
+4. Generate simulated readings
+5. Process device readings through callbacks
+6. Display detected alerts
+7. Generate monitoring summary
+8. Exit
+Choice (1-8): 2
+
+ID     Device Name               Type              Last Value    Status     
+--------------------------------------------------------------------------
+201    ServerRoom-Temp-A1        Temperature       N/A           Unprocessed
+202    CoolantPipe-Press-B1      Pressure          N/A           Unprocessed
+203    SolarNode-Batt-C1         Battery Voltage   N/A           Unprocessed
+204    TurbineBay-Temp-A2        Temperature       N/A           Unprocessed
+205    BackupUPS-Batt-C2         Battery Voltage   N/A           Unprocessed
+Registered devices: 5 | Unprocessed readings in queue: 0
+
+Menu
+...
+Choice (1-8): 1
+
+Register New Device
+Device ID: 201
+Duplicate ID 201 rejected. Device already registered.
+
+Menu
+...
+Choice (1-8): 1
+
+Register New Device
+Device ID: 206
+Device Name: HydraulicPipe-Press-B2
+Sensor Type (1 = Temperature, 2 = Pressure, 3 = Battery Voltage): 2
+Registered HydraulicPipe-Press-B2 (ID 206, Pressure). Active devices: 6 (408 bytes).
+
+Menu
+...
+Choice (1-8): 3
+
+Device ID to remove: 205
+Removed BackupUPS-Batt-C2 (ID 205). Active devices: 5 (340 bytes).
+
+Menu
+...
+Choice (1-8): 4
+
+Simulation Ranges:
+  Temperature: -15.0 C .. 68.0 C (safe 0.0 .. 45.0 C)
+  Pressure   : 82 kPa .. 142 kPa (safe 95 .. 125 kPa)
+  Battery    : 2.85 V .. 4.42 V (safe 3.30 .. 4.20 V)
+Readings to generate (10-200, Enter for 12): 15
+
+No.   ID     Device Name             Type              Generated     State         
+--------------------------------------------------------------------------------
+1     201    ServerRoom-Temp-A1      Temperature       60.47 C       Queued        
+2     202    CoolantPipe-Press-B1    Pressure          128 kPa       Queued        
+3     203    SolarNode-Batt-C1       Battery Voltage   3.22 V        Queued        
+4     204    TurbineBay-Temp-A2      Temperature       3.49 C        Queued        
+5     206    HydraulicPipe-Press-B2  Pressure          111 kPa       Queued        
+6     206    HydraulicPipe-Press-B2  Pressure          131 kPa       Queued        
+7     203    SolarNode-Batt-C1       Battery Voltage   3.94 V        Queued        
+8     201    ServerRoom-Temp-A1      Temperature       9.21 C        Queued        
+9     206    HydraulicPipe-Press-B2  Pressure          132 kPa       Queued        
+10    203    SolarNode-Batt-C1       Battery Voltage   4.34 V        Queued        
+11    203    SolarNode-Batt-C1       Battery Voltage   3.08 V        Queued        
+12    206    HydraulicPipe-Press-B2  Pressure          112 kPa       Queued        
+13    202    CoolantPipe-Press-B1    Pressure          84 kPa        Queued        
+14    204    TurbineBay-Temp-A2      Temperature       37.78 C       Queued        
+15    203    SolarNode-Batt-C1       Battery Voltage   3.89 V        Queued        
+Generated 15 readings (15 queued for Option 5 callback processing).
+
+Menu
+...
+Choice (1-8): 5
+
+Processing 15 Readings via Callbacks
+No.   ID     Device Name             Type              Value       Callback              Result            
+-------------------------------------------------------------------------------------------------------
+1     201    ServerRoom-Temp-A1      Temperature       60.47 C     temperature_monitor   Range Alert       
+2     202    CoolantPipe-Press-B1    Pressure          128 kPa     pressure_monitor      Range Alert       
+3     203    SolarNode-Batt-C1       Battery Voltage   3.22 V      battery_monitor       Range Alert       
+4     204    TurbineBay-Temp-A2      Temperature       3.49 C      temperature_monitor   Normal            
+5     206    HydraulicPipe-Press-B2  Pressure          111 kPa     pressure_monitor      Normal            
+6     206    HydraulicPipe-Press-B2  Pressure          131 kPa     pressure_monitor      Range Alert       
+7     203    SolarNode-Batt-C1       Battery Voltage   3.94 V      battery_monitor       Drift Alert       
+8     201    ServerRoom-Temp-A1      Temperature       9.21 C      temperature_monitor   Drift Alert       
+9     206    HydraulicPipe-Press-B2  Pressure          132 kPa     pressure_monitor      Range Alert       
+10    203    SolarNode-Batt-C1       Battery Voltage   4.34 V      battery_monitor       Range Alert       
+11    203    SolarNode-Batt-C1       Battery Voltage   3.08 V      battery_monitor       Range + Drift Alert
+12    206    HydraulicPipe-Press-B2  Pressure          112 kPa     pressure_monitor      Normal            
+13    202    CoolantPipe-Press-B1    Pressure          84 kPa      pressure_monitor      Range + Drift Alert
+14    204    TurbineBay-Temp-A2      Temperature       37.78 C     temperature_monitor   Drift Alert       
+15    203    SolarNode-Batt-C1       Battery Voltage   3.89 V      battery_monitor       Drift Alert       
+
+Menu
+...
+Choice (1-8): 6
+
+Detected Alerts
+--------------------------
+Alert 1: Device 201 (ServerRoom-Temp-A1 - Temperature)
+  Reading  : 60.47 C (Expected: 0.0 C to 45.0 C)
+  Reason   : Temperature exceeded maximum safe limit
+  Callback : temperature_monitor()
+Alert 2: Device 202 (CoolantPipe-Press-B1 - Pressure)
+  Reading  : 128 kPa (Expected: 95 kPa to 125 kPa)
+  Reason   : Pressure above maximum operating threshold
+  Callback : pressure_monitor()
+Alert 3: Device 203 (SolarNode-Batt-C1 - Battery Voltage)
+  Reading  : 3.22 V (Expected: 3.30 V to 4.20 V)
+  Reason   : Battery voltage critically low
+  Callback : battery_monitor()
+Alert 4: Device 206 (HydraulicPipe-Press-B2 - Pressure)
+  Reading  : 131 kPa (Expected: 95 kPa to 125 kPa)
+  Reason   : Pressure above maximum operating threshold
+  Callback : pressure_monitor()
+Alert 5: Device 203 (SolarNode-Batt-C1 - Battery Voltage)
+  Reading  : 3.94 V (delta 0.72) (Expected: Step change <= 0.65 V)
+  Reason   : Abrupt voltage swing from 3.22 V to 3.94 V
+  Callback : sensor_drift_detector()
+Alert 6: Device 201 (ServerRoom-Temp-A1 - Temperature)
+  Reading  : 9.21 C (delta 51.26) (Expected: Step change <= 18.0 C)
+  Reason   : Rapid temperature jump from 60.47 C to 9.21 C
+  Callback : sensor_drift_detector()
+Alert 7: Device 206 (HydraulicPipe-Press-B2 - Pressure)
+  Reading  : 132 kPa (Expected: 95 kPa to 125 kPa)
+  Reason   : Pressure above maximum operating threshold
+  Callback : pressure_monitor()
+Alert 8: Device 203 (SolarNode-Batt-C1 - Battery Voltage)
+  Reading  : 4.34 V (Expected: 3.30 V to 4.20 V)
+  Reason   : Battery voltage above safe charge ceiling
+  Callback : battery_monitor()
+Alert 9: Device 203 (SolarNode-Batt-C1 - Battery Voltage)
+  Reading  : 3.08 V (Expected: 3.30 V to 4.20 V)
+  Reason   : Battery voltage critically low
+  Callback : battery_monitor()
+Alert 10: Device 203 (SolarNode-Batt-C1 - Battery Voltage)
+  Reading  : 3.08 V (delta 1.26) (Expected: Step change <= 0.65 V)
+  Reason   : Abrupt voltage swing from 4.34 V to 3.08 V
+  Callback : sensor_drift_detector()
+Alert 11: Device 202 (CoolantPipe-Press-B1 - Pressure)
+  Reading  : 84 kPa (Expected: 95 kPa to 125 kPa)
+  Reason   : Pressure below minimum operating threshold
+  Callback : pressure_monitor()
+Alert 12: Device 202 (CoolantPipe-Press-B1 - Pressure)
+  Reading  : 84 kPa (delta 44) (Expected: Step change <= 22 kPa)
+  Reason   : Sudden pressure shift from 128 kPa to 84 kPa
+  Callback : sensor_drift_detector()
+Alert 13: Device 204 (TurbineBay-Temp-A2 - Temperature)
+  Reading  : 37.78 C (delta 34.29) (Expected: Step change <= 18.0 C)
+  Reason   : Rapid temperature jump from 3.49 C to 37.78 C
+  Callback : sensor_drift_detector()
+Alert 14: Device 203 (SolarNode-Batt-C1 - Battery Voltage)
+  Reading  : 3.89 V (delta 0.81) (Expected: Step change <= 0.65 V)
+  Reason   : Abrupt voltage swing from 3.08 V to 3.89 V
+  Callback : sensor_drift_detector()
+Total alert events logged: 14
+
+Menu
+...
+Choice (1-8): 7
+
+Monitoring Summary
+--------------------------
+Student ID                : 1376251039
+Registered devices        : 5
+Total readings processed  : 15
+  Normal readings         : 3
+  Abnormal readings       : 12 (Normal + Abnormal = 15)
+
+Alerts by Device Type (14 total events; one reading can trigger range + drift):
+  Temperature alerts      : 3 (Range: 1, Drift: 2)
+  Pressure alerts         : 5 (Range: 4, Drift: 1)
+  Battery Voltage alerts  : 6 (Range: 3, Drift: 3)
+
+Custom Callback (sensor_drift_detector):
+  Consecutive checks run  : 10
+  Drift alerts flagged    : 6
+  Max step deltas seen    : 51.26 C | 44 kPa | 1.26 V
+
+Menu
+...
+Choice (1-8): 8
+
+Freed devices, queue, and alert records.

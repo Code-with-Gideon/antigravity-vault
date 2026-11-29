@@ -1,0 +1,104 @@
+1. Language
+2. 1. Venture Name *
+3. 2. Do you have a physical location? *
+4. Yes
+5. No
+6. District
+7. City/Town
+8. Physical Address
+9. Google Maps Link (optional)
+10. 3. When was the venture founded? *
+11. 4. Has your venture been formally registered as a legal entity? *
+12. 5. Legal status of your venture
+13. 6. Registration authority
+14. 7. Which best describes the current stage of your venture? *
+15. 8. Which sector/focus area best describes your solution? *
+16. Early Learning &amp; Primary Education
+17. Secondary &amp; Higher Education
+18. Technical, Vocational &amp; Workforce Development
+19. Teacher &amp; Educator Support
+20. Adult Learning &amp; Lifelong Skills
+21. Agriculture &amp; Livelihood Education
+22. Inclusive &amp; Special Needs Education
+23. Refugee &amp; Marginalised Communities
+24. Education Systems &amp; School Infrastructure
+25. Career Pathways &amp; Employment Services
+26. 9. Link to Website
+27. 10. Links to social media pages
+28. 11. Have you previously participated in any incubation, acceleration, or fellowship programme? *
+29. 12. How did you hear about Mastercard Foundation EdTech Fellowship Uganda Cohort 2? *
+30. Programme website or Hive Colab website
+31. Social media
+32. Referral from a partner organisation
+33. Referral from a past Fellowship venture
+34. Fellowship information session or masterclass
+35. Radio
+36. Television
+37. Newspaper or online article
+38. WhatsApp
+39. Email or newsletter
+40. Event, conference, or exhibition
+41. Other media coverage
+42. Other
+43. 1. Founders *
+44. 2. Other Team Members
+45. 3. Full-time staff *
+46. Part-time staff *
+47. 4. Primary Fellowship contact *
+48. 5. Briefly explain why your team is best positioned to solve this EdTech problem. *
+49. 1. Describe the education challenge your venture addresses and how your solution solves it. *
+50. 2. Which learners or users do you primarily serve? *
+51. 3. Which languages is your solution available in? *
+52. 4. Which platforms or devices is your solution available on? *
+53. 5. Does it work offline? *
+54. 6. Which districts or regions in Uganda does your solution currently serve? *
+55. All regions / national coverage
+56. Central Uganda
+57. Eastern Uganda
+58. Northern Uganda
+59. West Nile
+60. Western Uganda
+61. South Western Uganda
+62. Karamoja
+63. Refugee settlements
+64. 7. Link to your product demo
+65. 1. Who pays for your solution? *
+66. 2. Which revenue model best describes your venture? *
+67. B2C (learners/users pay directly)
+68. B2B (schools/institutions pay)
+69. B2G (government-funded/procured)
+70. Freemium
+71. Grant/donor-funded
+72. How do you generate revenue? *
+73. Have you raised external funding before? *
+74. 3. How would you use the Fellowship grant if awarded? *
+75. 4. How will participating in this Fellowship help your venture grow? *
+76. 1. Does your organisation have a Gender, Safeguarding, or Child Protection Policy in place? *
+77. 2. Describe the safeguarding measures your organisation has in place. *
+78. 3. Do you have procedures for reporting and responding to safeguarding concerns? *
+79. 4. Do your end users include minors (under 18)? *
+80. 5. Safeguarding focal point *
+81. 6. How does your solution ensure accessibility and inclusion for underserved or vulnerable groups? *
+82. 1. How do you currently measure the effectiveness or impact of your solution? *
+83. 2. How frequently do you collect and review data on your users or beneficiaries? *
+84. 3. How do you use the data you collect? *
+85. Improve or refine our product/features
+86. Inform strategic or operational decision-making
+87. Monitor learner or user progress
+88. Measure programme or business impact
+89. Report to funders, investors, or partners
+90. Track customer satisfaction and feedback
+91. Identify areas for product improvement or innovation
+92. Support marketing and business development decisions
+93. Meet regulatory or compliance requirements
+94. We do not currently use data systematically.
+95. 4. Do you have a documented MEL framework, plan, or results framework? *
+96. 5. What tools or systems do you use to collect and manage data? *
+97. 6. What evidence do you currently have that your solution improves learning outcomes? *
+98. 7. Are you registered with the Personal Data Protection Office (PDPO)? *
+99. Conflict of Interest *
+100. Marketing consent, part 1 - name and logo *
+101. Marketing consent, part 2 - content, photographs and quotes *
+102. I confirm I have read the Safeguarding &amp; Data Privacy Statement and consent to my data being processed as described.
+103. I confirm that the information provided is accurate to the best of my knowledge and that I am authorised to submit it on behalf of the venture.
+104. Supporting legal/registration document (optional unless required by the opportunity)

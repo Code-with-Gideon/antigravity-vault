@@ -1,0 +1,80 @@
+
+--- PAGE 1 ---
+The Black Box Saving Lives on African Roads
+BRAND MANUAL
+
+--- PAGE 2 ---
+GET STARTED
+LOGO HISTORY
+ABOUT THE BRAND
+COLOR PALETTE
+TYPOGRAPHY 
+LOGO VARIANT 
+IMAGINARY STYLES
+1
+
+--- PAGE 3 ---
+HISTORY
+G
+LETTER G
++
+HELMET
+=
+2
+
+--- PAGE 4 ---
+ABOUT  US
+L-Guard is an IoT-powered black box for road 
+transport thatsaves lives and improves safety. It 
+tracks driving activity,speed, movement, shocks, and 
+location, while securely storingthis data for hospitals, 
+insurers, and law enforcement. In case of an 
+accident, it instantly alerts nearby hospitals via GSM 
+andgives medical teams access to driver details for 
+faster care.
+Th
+e device works both online and offline, making it reliable even in remote areas.
+3
+
+--- PAGE 5 ---
+COLOR PALETTE
+H E X C O D E :
+# 2 5 6 3 E B
+R G B :
+3 7 9 9 2 3 5
+C S S :
+rg b a ( 3 7, 9 9, 2 3 5 , 1 )
+H E X C O D E :
+# 0 8 0 6 0 4
+C S S :
+rg b a ( 0 , 0 , 0 , 0 .9 )
+R G B :
+0 0 0
+4
+
+--- PAGE 6 ---
+TYPOGRAPHY
+Aa.
+Outfit
+abcdefghijklmnopqrstuvwxyz
+abcdefghijklmnopqrstuvw
+xyz
+1234567890
+Aa.
+Outfit
+5
+abcdefghijklmnopqrstuvwxyz
+abcdefghijklmnopqrstuvw
+xyz
+1234567890
+
+--- PAGE 7 ---
+LOGO VARIANT 
+6
+
+--- PAGE 8 ---
+IMAGINARY STYLES
+7
+
+--- PAGE 9 ---
+THANK YOU

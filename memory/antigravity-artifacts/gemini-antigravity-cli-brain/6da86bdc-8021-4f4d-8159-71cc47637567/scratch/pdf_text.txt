@@ -1,0 +1,536 @@
+======================================================================
+1c11a968 pages 4
+--- page 1 ---
+SCORE ACE LIMITED 
+FOUNDER SEPARATION AGREEMENT AND DEED OF 
+RELINQUISHMENT 
+ 
+ 
+THIS SEPARATION AGREEMENT (the "Agreement") is made and entered into this 14 day of 
+MARCH, 2026 (the "Effective Date"). 
+BETWEEN: 
+1.​ SCORE ACE LIMITED, a private limited liability company incorporated under the laws of 
+the Federal Republic of Nigeria (the "Company"); 
+2.​ GIDEON ERIOLUWA OLOWOYO, residing at Kigali, Rwanda; acting in his capacity as the 
+Remaining Founder and Chief Executive Officer (the "Remaining Founder"); and 
+3.​ KEHINDE TIMILEHIN AJASA, residing at Lagos, Nigeria (the "Departing Founder"). 
+(Collectively referred to as the "Parties"). 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Confidential – Internal Use Only
+--- page 2 ---
+RECITALS 
+WHEREAS, the Remaining Founder and the Departing Founder entered into a Founders' 
+Agreement dated 16th December 2025 (the "Founders' Agreement") to govern the operations, 
+equity, and management of the Company. 
+WHEREAS, the Departing Founder has expressed his desire to voluntarily resign from his 
+position as Chief Technology Officer (CTO) and from all duties related to the Company, 
+effective immediately. 
+WHEREAS, under Clause 3.5 of the Founders' Agreement, a Founder who voluntarily resigns 
+within the first twenty-four (24) months is classified as a "Bad Leaver" and forfeits all vested and 
+unvested shares to the Company pool at no cost. 
+WHEREAS, the Parties wish to formally dissolve their working relationship, transfer all 
+Company assets, and outline their continuing obligations under the Founders' Agreement. 
+NOW, THEREFORE, the Parties agree as follows: 
+1. RESIGNATION 
+1.1. The Departing Founder hereby voluntarily resigns as Chief Technology Officer (CTO), 
+Director, and from any other capacity, employment, or role within Score Ace Limited, effective 
+immediately upon the execution of this Agreement. 
+1.2. The Company and the Remaining Founder formally accept this resignation. 
+2. RELINQUISHMENT OF EQUITY 
+2.1. The Departing Founder acknowledges that his resignation occurs prior to the twenty-four 
+(24) month vesting cliff outlined in Clause 3.2 of the Founders' Agreement. 
+2.2. In strict accordance with Clause 3.5 of the Founders' Agreement, the Departing Founder 
+hereby absolutely and irrevocably forfeits, surrenders, and relinquishes 100% of his Founder 
+Shares (both vested and unvested) back to the Company and/or the Remaining Founder at 
+zero cost. 
+2.3. The Departing Founder confirms he holds 0% equity or interest in Score Ace Limited and 
+waives any and all future claims to shares, dividends, options, or compensation. 
+3. TRANSFER OF ASSETS AND INTELLECTUAL PROPERTY 
+3.1. Pursuant to Clause 8.1 of the Founders' Agreement, the Departing Founder reaffirms that 
+all Intellectual Property, including but not limited to source code, algorithms, designs, trade 
+1
+--- page 3 ---
+secrets, and business strategies created during his tenure, are the sole and exclusive property 
+of Score Ace Limited. 
+3.2. The Departing Founder agrees to surrender and transfer all Company assets to the 
+Remaining Founder within forty-eight (48) hours of the Effective Date, including but not 
+limited to: 
+●​ Full administrative access and ownership rights to the Company's GitHub repositories. 
+●​ Administrative access to Company email addresses, hosting platforms, domains, and 
+databases. 
+●​ Any written code, documentation, physical devices, or confidential materials belonging to 
+the Company. 
+4. SURVIVING OBLIGATIONS 
+4.1. Confidentiality: The Departing Founder acknowledges that Clause 9.1 of the Founders' 
+Agreement survives this separation. He shall hold all Confidential Information regarding Score 
+Ace in strict confidence indefinitely. 
+4.2. Non-Competition: The Departing Founder reaffirms his obligations under Clause 10.1 of 
+the Founders' Agreement, agreeing not to engage, directly or indirectly, in any business that 
+competes with Score Ace's core activities in EdTech grading or OMR analytics in Nigeria for a 
+period of three (3) years from the Effective Date of this Agreement. 
+5. NON-DISPARAGEMENT 
+5.1. The Parties mutually agree that they shall not, at any time, make any written or verbal 
+statements, or cause or encourage others to make any statements, that defame, disparage, or 
+in any way criticize the personal or business reputation, practices, or conduct of the other 
+Party, or the Company and its future employees/investors. 
+6. MUTUAL RELEASE OF CLAIMS 
+6.1. The Departing Founder hereby releases and forever discharges the Company and the 
+Remaining Founder from any and all claims, liabilities, demands, or causes of action arising out 
+of his involvement with Score Ace Limited. 
+6.2. The Company and Remaining Founder release the Departing Founder from any future 
+operational liabilities, provided the Departing Founder strictly adheres to the surviving 
+obligations outlined in Sections 3, 4, and 5 of this Agreement. 
+7. FURTHER ASSURANCES 
+7.1. The Departing Founder agrees to execute and deliver any additional documents, 
+agreements, or instruments that the Company may reasonably request in the future to fully 
+effectuate the transfer of Intellectual Property, the relinquishment of equity, or the terms of this 
+2
+--- page 4 ---
+Agreement. 
+8. GOVERNING LAW AND DISPUTE RESOLUTION 
+8.1. This Agreement shall be governed by and construed in accordance with the laws of the 
+Federal Republic of Nigeria. 
+8.2. Any disputes arising from or relating to this Agreement shall be referred to and finally 
+resolved by binding arbitration under the rules of the Lagos Court of Arbitration (LCA). 
+EXECUTION 
+IN WITNESS WHEREOF, the Parties have executed this Separation Agreement as of the 
+Effective Date. 
+FOR THE COMPANY / REMAINING FOUNDER: 
+Signature: __________________________ 
+GIDEON ERIOLUWA OLOWOYO 
+Date: 14th of March, 2026 
+ 
+THE DEPARTING FOUNDER: 
+Signature: __________________________ 
+KEHINDE TIMILEHIN AJASA 
+Date: ______________________________ 
+3
+======================================================================
+543981b1 pages 7
+--- page 1 ---
+Score Ace Founders' Agreement 
+(Nigeria) - 2026 
+ 
+ 
+ 
+This Founders' Agreement (hereinafter referred to as the "Agreement") is made as of 
+16th December, 2025 (Effective Date). 
+Founders' Details 
+The following individuals (collectively referred to as the "Founders") constitute the founding 
+team of Score Ace Limited: 
+Founder Name 
+Nationality 
+Role (Score Ace) 
+Equity (%) 
+Gideon Erioluwa 
+Olowoyo 
+Nigerian 
+Chief Executive 
+Officer (CEO) 
+50% 
+Kehinde Timilehin 
+Ajasa 
+Nigerian 
+Chief Technology 
+Officer (CTO) 
+50% 
+Preamble and Company Purpose 
+WHEREAS, the Founders have a shared vision to establish, develop, and grow a business 
+venture under the name SCORE ACE LIMITED (hereinafter referred to as the "Company") 
+duly incorporated or to be incorporated and existing under the laws of Nigeria. 
+WHEREAS, the Founders recognize the benefits of formalizing their mutual understandings, 
+responsibilities, and commitments with respect to the creation and operation of the Company; 
+NOW, THEREFORE, in consideration of the mutual covenants contained herein and other good 
+and valuable consideration, the Founders agree as follows: 
+1. Definition of Terms 
+Term 
+Definition 
+Business Concept 
+The design, development, and deployment 
+of EdTech solutions that use image
+--- page 2 ---
+scanning and Artificial Intelligence (AI) for 
+instant grading of multiple-choice and 
+theory examination papers, providing 
+real-time student/class analytics. 
+Company 
+Score Ace Limited, a private limited 
+liability company duly incorporated and 
+registered under the laws of Nigeria. 
+Incorporation Date 
+The date affixed to the Company's 
+incorporation certificate (e.g., January 15, 
+2026). 
+Ordinary Resolution 
+A decision taken by and approved by 
+Founders representing more than 50% of 
+the Founder Shares. 
+Special Resolution 
+A decision taken and approved by 
+Founders representing at least 75% of the 
+total voting Founder Shares. 
+Underperformance 
+The failure of a Founder to meet two (2) 
+consecutive, material Key Performance 
+Indicators (KPIs) as defined and 
+documented annually by the Board, and 
+confirmed by a Special Resolution of the 
+Remaining Founders. 
+2. Ownership and Vesting 
+2.1 Ownership Structure 
+Item 
+Allocation 
+Notes 
+Founder Shares 
+100% (Erioluwa Olowoyo 
+50%, Kehinde Ajasa 50%) 
+All shares subject to 
+reverse vesting. 
+Future Allocation 
+(Reserved) 
+Up to 25% 
+Reserved for future 
+investors and the Employee 
+Stock Option Pool (ESOP). 
+Requires Unanimous 
+Resolution to issue.
+--- page 3 ---
+2.2 Vesting Schedule 
+●​ Reverse Vesting: All Founder Shares are subject to reverse vesting over a period of four 
+(4) years, commencing on the Incorporation Date. 
+●​ Two-Year Cliff: No Shares vest during the first twelve (24) months. On the Second 
+Company Anniversary, twenty-five percent (25%) of each Founder's Shares shall vest. 
+●​ Monthly Vesting: The remaining seventy-five percent (75%) shall vest in equal monthly 
+installments over the following thirty-six (36) months. 
+●​ Acceleration: In the event of a Change of Control (merger/acquisition), all unvested 
+Founder Shares shall immediately vest. 
+2.3 Leaving Founders 
+Situation 
+Unvested Shares 
+Vested Shares 
+Good Leaver (Death, 
+Disability, Mutual 
+Agreement) 
+Automatically vest 
+immediately. 
+Retained by the 
+Founder/Estate. 
+Bad Leaver (Material 
+Breach, Voluntary 
+Resignation within 2 years, 
+Underperformance) 
+Forfeited and returned to 
+the Company pool at no 
+cost. 
+Forfeited and offered to 
+Remaining Founders for 
+redistribution at no cost 
+(Strict Clause). 
+Departure after 2 years 
+(before full vesting) 
+Forfeited. 
+Retained by the Founder 
+and subject to Right of First 
+Refusal (ROFR) at Fair 
+Market Value. 
+3. Decision Making and Governance 
+3.1 Decision Making Thresholds 
+Resolution Type 
+Required Approval 
+Key Decisions (Examples) 
+Unanimous Resolution 
+All Founders (100%) 
+Sale of the Company, 
+Liquidation, Material 
+alteration of the Business 
+Concept, 
+Appointment/Removal of 
+the CEO, Any decision
+--- page 4 ---
+materially altering Founder 
+rights. 
+Special Resolution 
+75% of Founder Shares 
+Admission of a new 
+Founder, Increase in 
+Shares/Equity Instruments, 
+Amendment of Bylaws, 
+Incurring Indebtedness in 
+excess of ₦2,000,000 
+(Two Million Naira), 
+Redemption of Shares. 
+Ordinary Resolution 
+$> 50\%$ of Founder 
+Shares 
+All other day-to-day 
+matters not requiring 
+Unanimous or Special 
+Resolution, including the 
+annual review and 
+adjustment of the 
+Indebtedness Threshold 
+(₦2,000,000). 
+3.2 Governing Law and Dispute Resolution 
+●​ Governing Law: This Agreement shall be governed by and construed in accordance with 
+the laws of the Federal Republic of Nigeria. 
+●​ Dispute Resolution: Any dispute, controversy, or claim arising out of or in connection 
+with this Agreement shall be referred to and finally resolved by binding arbitration 
+under the rules of the Lagos Court of Arbitration (LCA), with the seat of arbitration being 
+Lagos, Nigeria. This process shall be confidential. 
+●​ Exempt Transfers: Transfers of shares to a wholly-owned affiliated entity or trust of a 
+Founder for personal estate or tax planning purposes shall be exempt from the Right of 
+First Refusal (ROFR), provided the Founder retains control. 
+4. Founder Roles and Responsibilities (Score Ace) 
+Founder Full Name 
+Position 
+Detailed Key 
+Responsibilities 
+Erioluwa Gideon Olowoyo 
+Chief Executive Officer 
+(CEO) 
+1. Vision & Strategy: Set 
+the overall direction and 
+yearly goals (KPIs) for 
+Score Ace.
+--- page 5 ---
+2. Funding: Lead all efforts 
+to raise money 
+(fundraising, investor 
+pitches) and manage 
+investor relationships. 
+ 
+3. Partnerships & Sales: 
+Close major B2B contracts 
+with schools, state 
+education boards, and 
+external partners in Nigeria. 
+ 
+4. Operations & Finance: 
+Approve the company 
+budget, manage major 
+spending, and ensure 
+salaries and expenses are 
+handled correctly. 
+ 
+5. Compliance: 
+Responsible for the 
+annual filing of corporate 
+returns with CAC 
+(Corporate Affairs 
+Commission) and FIRS 
+(Federal Inland Revenue 
+Service) tax compliance. 
+Kehinde Timilehin Ajasa 
+Chief Technology Officer 
+(CTO) 
+1. Core Product 
+Development: Lead the 
+creation and ongoing 
+maintenance of the 
+AI/Machine Learning 
+models that perform the 
+grading (OMR/theory). 
+ 
+2. Infrastructure & 
+Reliability: Ensure the 
+mobile app and server 
+platform are fast, secure, 
+and always working for all
+--- page 6 ---
+users. 
+ 
+3. Data Security: Oversee 
+secure data storage and 
+encryption. Ensure full 
+compliance with the 
+NDPA (Nigeria Data 
+Protection Act) regarding 
+user and student data. 
+ 
+4. Security Protocol: 
+Responsible for the 
+annual NDPA Data Audit 
+and implementing the 
+72-hour Data Breach 
+Response Protocol 
+(immediate steps if a hack 
+occurs). 
+5. Non-Competition & IP 
+●​ Non-Compete Obligation: Each Founder agrees that during their involvement and for a 
+period of two (3) years after ceasing involvement, they shall not engage in any business 
+that competes with the Company's core activities in EdTech grading solutions, OMR 
+processing, or student data analytics for K-12 and tertiary institutions in Nigeria. 
+●​ IP Assignment: All Intellectual Property (code, designs, trade secrets) created by the 
+Founders related to the Business Concept, before or during their tenure, is automatically 
+and irrevocably assigned to Score Ace Limited. 
+●​ Confidentiality Survival: The obligations of confidentiality shall survive the 
+termination of this Agreement and continue indefinitely. 
+6. Board Management 
+●​ Board Structure: The initial Board shall consist of the two Founders. 
+●​ Independent Director Commitment: Upon securing the Company's first external equity 
+financing round, the Founders shall, by Special Resolution, appoint at least one (1) 
+independent, non-founder director to the Board. 
+7. Execution and Signatures 
+IN WITNESS WHEREOF, the Founders have executed this Agreement as of the Effective Date 
+first written above, acknowledging and agreeing to be bound by all the terms and conditions
+--- page 7 ---
+contained herein. 
+Founder 
+Signature 
+Date 
+Erioluwa Gideon Olowoyo 
+ 
+16th of December, 2025. 
+Kehinde Timilehin Ajasa 
+ 
+16th of December, 2025.
+======================================================================
+55b811e9 pages 9
+--- page 1 ---
+Helping schools and universities provide better learning outcomes.
+Giving teachers
+back their time to
+truly teach.
+SCORE ACE
+The ScoreAce Team.
+Presentation by :
+--- page 2 ---
+Introduction
+Score Ace is an AI-powered tool that helps teachers grade essays and
+theory exams instantly. Instead of spending hours marking papers, teachers
+can now scan students’ work with a phone, and Score Ace gives accurate
+scores, page by page.
+With just a little guidance from the teacher, the AI understands the marking
+rules, checks each answer, and even highlights where students did well or
+need improvement.
+By saving teachers time, Score Ace lets them do what they do best: TEACH. 
+SCORE ACE
+--- page 3 ---
+Problems
+SCORE ACE
+Teachers don’t get clear insights
+on student performances or
+trends.
+Large classes make it almost
+impossible to grade efficiently without
+help.
+No Smart Analytics
+Scalability is Hard
+Teachers spend hours marking
+essays and theory exams instead of
+teaching.
+Mistakes in grading can
+unfairly affect students’
+scores.
+Grading takes too long
+Human Error is Common
+--- page 4 ---
+SCORE ACE
+Teacher-in-the-loop Control
+Teachers set marking rules once, and the AI follows
+them, ensuring fair, customizable, and reliable scores for
+every student.
+Performance Analytics
+Score Ace generates clear insights on student
+performance, highlighting strengths, weaknesses, and
+trends to improve teaching and learning.
+AI-Powered Grading
+Score Ace instantly scans handwritten or typed essays
+and marks them accurately, saving teachers hours of
+grading.
+Solution - Score Ace
+Solution - Score Ace
+--- page 5 ---
+SCORE ACE
+Score Ace scans handwritten or typed answers
+using image recognition and AI to understand and
+score student responses accurately.
+AI + Computer Vision
+Teachers set the marking rules once. The AI follows
+these rules carefully, ensuring fair and consistent
+grading every time.
+Teacher-Guided Intelligence
+One teacher can grade hundreds or thousands of
+scripts using just a phone, making it easy to handle
+large classes.
+Fast & Scalable System
+Score Ace turns exam results into clear insights,
+showing what students understand and where they
+struggle
+Insight-Driven Analytics
+Technology & Approach
+Score Ace uses smart AI and simple design to help teachers grade essays
+quickly, fairly, and without stress.
+--- page 6 ---
+Current Traction
+Successfully tested Alpha version with
+teachers and schools.
+Positive feedback: fast, accurate, and easy
+to use.
+Milestones Achieved
+Conceptualized Score Ace and finalized core
+design.
+Built and tested AI-powered grading system for
+essays and theory exams.
+Validated accuracy and speed of marking,
+including handwritten scripts.
+Future Goals
+SCORE ACE
+Launch (Q2 2026): Official release of Score Ace to schools and universities.
+Early Adoption (Q4 2026): Onboard 50 schools and 2,000 teachers.
+Scale Up (2027): Expand to more African countries and key institutions.
+Next-Gen Features (2028): Add advanced analytics, trend tracking, and AI insights
+for student performance.
+Intended impact 
+Every year, millions of teachers spend hundreds of hours grading papers instead of teaching.
+With Score Ace, we are giving that time back. Not just to save hours; to let teachers inspire, to
+let students learn, and to change the future of education.
+--- page 7 ---
+Revenue Generation Strategy
+$10 => 2000 CREDITS/SCRIPTS
+Pricing Structure
+SCORE ACE
+Business Model
+B2B
+B2C
+$1.3 => 200 CREDITS/SCRIPTS
+--- page 8 ---
+Secondary Schools
+Universities
+Teachers and Lecturers
+0
+5
+10
+15
+20
+25
+Target Market
+Teachers who spend long hours grading theory and essay
+exams and want to save time.
+Schools with many students and limited staff, looking for
+faster and fairer grading.
+Institutions handling large classes, multiple courses, and
+heavy exam workloads
+Schools and universities seeking affordable, scalable, and
+modern AI solutions. 
+SCORE ACE
+--- page 9 ---
+Thank You
+So Much
+scoreace.org
+Website:
+Info@scoreace.org
+Mail Address :
+SCORE ACE

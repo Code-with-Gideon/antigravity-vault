@@ -1,0 +1,26 @@
+[1/4] Testing invalid CLI usage rejection...
+[2/4] Testing multi-threaded search across 4 sample files (including 0-match file)...
+===== MULTI-THREADED DOCUMENT ANALYZER =====
+Student ID: 1376251039 | Name: Erioluwa Gideon Olowoyo
+Search Keyword: IoT
+Number of Input Files: 4
+
+[Thread 1] Processing samples/document1.txt ...
+[Thread 2] Processing samples/document2.txt ...
+[Thread 3] Processing samples/document3.txt ...
+[Thread 4] Processing samples/zero_matches.txt ...
+[Thread 1] Successfully processed samples/document1.txt (5 occurrence(s) on 5 line(s) -> samples/document1_report.txt)
+[Thread 4] Successfully processed samples/zero_matches.txt (0 occurrence(s) on 0 line(s) -> samples/zero_matches_report.txt)
+[Thread 3] Successfully processed samples/document3.txt (3 occurrence(s) on 2 line(s) -> samples/document3_report.txt)
+[Thread 2] Successfully processed samples/document2.txt (4 occurrence(s) on 2 line(s) -> samples/document2_report.txt)
+
+===== PROCESSING SUMMARY =====
+samples/document1.txt: Completed (Occurrences: 5, Matching lines: 5, Report: samples/document1_report.txt)
+samples/document2.txt: Completed (Occurrences: 4, Matching lines: 2, Report: samples/document2_report.txt)
+samples/document3.txt: Completed (Occurrences: 3, Matching lines: 2, Report: samples/document3_report.txt)
+samples/zero_matches.txt: Completed (Occurrences: 0, Matching lines: 0, Report: samples/zero_matches_report.txt)
+
+All processing tasks finished. Succeeded: 4 | Failed: 0.
+[3/4] Testing graceful handling of missing input file alongside valid sibling threads...
+[4/4] Cleaning temporary generated reports inside samples/...
+[PASS] Project 5 multi-threaded tests all passed.

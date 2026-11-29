@@ -1,0 +1,22 @@
+1
+1
+2
+3
+5
+2
+6
+'life'
+6
+less-improved
+8
+7
+9
+3
+10
+Embedded Lab Field Notes
+Sensor nodes don't allocate fixed buffers; each sensor reads real-time data, filters noisy sensor spikes, and logs analog-to-digital-temperature-calibration-routine packets cleanly!
+If a node isn't calibrated, low-level pointer checks catch bad frames before memory fills up.
+
+4
+7
+11

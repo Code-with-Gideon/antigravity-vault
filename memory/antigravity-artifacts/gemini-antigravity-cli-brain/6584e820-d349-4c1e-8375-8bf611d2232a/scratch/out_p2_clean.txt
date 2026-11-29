@@ -1,0 +1,236 @@
+Student ID: 1376251039
+Project: Dynamic Text Mining and Linguistic Pattern Analyzer
+Source: On the Origin of Species (Chapter XIV, pp. 489-490) by Charles Darwin (John Murray, 1859)
+Custom Analysis: Lexical Diversity Score
+
+Initial Text Source:
+1. Load 219-word published passage (Charles Darwin, 1859)
+2. Paste or type a paragraph now
+Select (1-2, Enter for 1): 1
+Loaded passage (1317 chars in 2048-byte heap buffer): 219 words, 135 distinct.
+
+Menu
+1. Count words
+2. Longest word
+3. Most frequent word
+4. Display word statistics
+5. Sort word statistics
+6. Search for a word
+7. Generate text summary
+8. Run custom linguistic analysis
+9. Memory address inspection
+10. Enter or paste a new paragraph
+11. Exit
+Choice (1-11): 1
+
+Word Count
+Total words   : 219
+Distinct words: 135
+Buffer size   : 1317 chars stored in 2048-byte heap block
+
+Menu
+...
+Choice (1-11): 2
+
+Longest word: 'less-improved' (length: 13, count: 1)
+
+Menu
+...
+Choice (1-11): 3
+
+Most frequent word(s):
+'and' -> 12 occurrences (5.48% of text)
+
+Menu
+...
+Choice (1-11): 5
+
+Sort Word Statistics:
+1. Alphabetically (A to Z)
+2. By frequency (highest first)
+Sort order (1-2): 2
+Sorted 135 words by frequency.
+
+Menu
+...
+Choice (1-11): 6
+
+Word to search: 'life'
+Found 'life' -> 3 occurrence(s) at entry 000001C499E77FD0
+
+Menu
+...
+Choice (1-11): 6
+
+Word to search: less-improved
+Found 'less-improved' -> 1 occurrence(s) at entry 000001C499E78EC4
+
+Menu
+...
+Choice (1-11): 8
+
+Lexical Diversity Analysis
+--------------------------
+Formula: LDS = 100 * (0.65 * (V / N) + 0.35 * (H1 / V))
+Total words (N)         : 219
+Distinct words (V)      : 135
+Single-use words (H1)   : 105 (77.78% of vocabulary)
+Type-Token Ratio (V / N): 0.6164 (61.64%)
+Lexical Diversity Score : 67.29 / 100.00 (Moderate-high diversity)
+
+Menu
+...
+Choice (1-11): 7
+
+Text Summary
+--------------------------
+Student ID              : 1376251039
+Source                  : On the Origin of Species (Chapter XIV, pp. 489-490) by Charles Darwin (John Murray, 1859)
+Total words             : 219
+Distinct words          : 135
+Average word length     : 4.87 characters
+Longest word            : 'less-improved' (13 characters)
+Most frequent word      : 'and' (12 occurrences)
+Lexical Diversity Score : 67.29 / 100.00 (TTR: 61.64%, H1: 105 -> Moderate-high diversity)
+
+Menu
+...
+Choice (1-11): 9
+Select wordStat index (0 to 134, Enter for 0): 3
+
+Memory Inspection
+--------------------------
+Text buffer address   : 000001C499E71260
+Word statistics array : 000001C499E77DC0
+Selected word-stat    : 000001C499E77E44 (index 3 -> 'a', count=6)
+
+What these addresses represent:
+1. 000001C499E71260 is the heap block holding the raw null-terminated text (1318/2048 bytes).
+2. 000001C499E77DC0 is the start of the dynamic struct wordStat array (256 slots, 44 bytes each).
+3. 000001C499E77E44 is stats + 3, sitting 132 bytes past the start of the wordStat array.
+
+Menu
+...
+Choice (1-11): 10
+
+Source title/author (press Enter for 'Custom User Input'): Embedded Lab Field Notes
+Paste or type paragraph below (press Enter twice to finish):
+Sensor nodes don't allocate fixed buffers; each sensor reads real-time data, filters noisy sensor spikes, and logs analog-to-digital-temperature-calibration-routine packets cleanly!
+If a node isn't calibrated, low-level pointer checks catch bad frames before memory fills up.
+
+Note: word longer than 39 chars truncated to 'analog-to-digital-temperature-calibrati'
+Grew text buffer from 64 to 512 bytes (275 chars). Extracted 35 words (33 distinct).
+
+Menu
+...
+Choice (1-11): 4
+
+Idx    Word                                      Length   Count
+---------------------------------------------------------------
+0      sensor                                         6       3
+1      nodes                                          5       1
+2      don't                                          5       1
+3      allocate                                       8       1
+4      fixed                                          5       1
+5      buffers                                        7       1
+6      each                                           4       1
+7      reads                                          5       1
+8      real-time                                      9       1
+9      data                                           4       1
+10     filters                                        7       1
+11     noisy                                          5       1
+12     spikes                                         6       1
+13     and                                            3       1
+14     logs                                           4       1
+15     analog-to-digital-temperature-calibrati       39       1
+16     packets                                        7       1
+17     cleanly                                        7       1
+18     if                                             2       1
+19     a                                              1       1
+20     node                                           4       1
+21     isn't                                          5       1
+22     calibrated                                    10       1
+23     low-level                                      9       1
+24     pointer                                        7       1
+25     checks                                         6       1
+26     catch                                          5       1
+27     bad                                            3       1
+28     frames                                         6       1
+29     before                                         6       1
+30     memory                                         6       1
+31     fills                                          5       1
+32     up                                             2       1
+Distinct: 33 | Total words: 35 | Allocated slots: 64
+
+Menu
+...
+Choice (1-11): 5
+
+Sort Word Statistics:
+1. Alphabetically (A to Z)
+2. By frequency (highest first)
+Sort order (1-2): 1
+Sorted 33 words alphabetically.
+
+Menu
+...
+Choice (1-11): 4
+
+Idx    Word                                      Length   Count
+---------------------------------------------------------------
+0      a                                              1       1
+1      allocate                                       8       1
+2      analog-to-digital-temperature-calibrati       39       1
+3      and                                            3       1
+4      bad                                            3       1
+5      before                                         6       1
+6      buffers                                        7       1
+7      calibrated                                    10       1
+8      catch                                          5       1
+9      checks                                         6       1
+10     cleanly                                        7       1
+11     data                                           4       1
+12     don't                                          5       1
+13     each                                           4       1
+14     fills                                          5       1
+15     filters                                        7       1
+16     fixed                                          5       1
+17     frames                                         6       1
+18     if                                             2       1
+19     isn't                                          5       1
+20     logs                                           4       1
+21     low-level                                      9       1
+22     memory                                         6       1
+23     node                                           4       1
+24     nodes                                          5       1
+25     noisy                                          5       1
+26     packets                                        7       1
+27     pointer                                        7       1
+28     reads                                          5       1
+29     real-time                                      9       1
+30     sensor                                         6       3
+31     spikes                                         6       1
+32     up                                             2       1
+Distinct: 33 | Total words: 35 | Allocated slots: 64
+
+Menu
+...
+Choice (1-11): 7
+
+Text Summary
+--------------------------
+Student ID              : 1376251039
+Source                  : Embedded Lab Field Notes
+Total words             : 35
+Distinct words          : 33
+Average word length     : 6.43 characters
+Longest word            : 'analog-to-digital-temperature-calibrati' (39 characters)
+Most frequent word      : 'sensor' (3 occurrences)
+Truncated (>39 chars)   : 1 word(s)
+Lexical Diversity Score : 95.23 / 100.00 (TTR: 94.29%, H1: 32 -> High lexical diversity)
+
+Menu
+...
+Choice (1-11): 11
+
+Freed text buffer and word statistics array.

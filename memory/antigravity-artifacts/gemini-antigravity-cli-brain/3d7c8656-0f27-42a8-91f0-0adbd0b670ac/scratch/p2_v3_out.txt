@@ -1,0 +1,283 @@
+Student ID: 1376251039
+Project: Dynamic Text Mining and Linguistic Pattern Analyzer
+Source: On the Origin of Species (Chapter XIV, pp. 489-490) by Charles Darwin (John Murray, 1859)
+Custom Analysis: Lexical Diversity Score
+
+Initial Text Source:
+1. Load 219-word published passage (Charles Darwin, 1859)
+2. Paste or type a paragraph now
+Select (1-2, Enter for 1): Loaded passage (1317 chars in 2048-byte heap buffer): 219 words, 135 distinct.
+
+Menu
+1. Count words
+2. Longest word
+3. Most frequent word
+4. Display word statistics
+5. Sort word statistics
+6. Search for a word
+7. Generate text summary
+8. Run custom linguistic analysis
+9. Memory address inspection
+10. Enter or paste a new paragraph
+11. Exit
+Choice (1-11): 
+Word Count
+Total words   : 219
+Distinct words: 135
+Buffer size   : 1317 chars stored in 2048-byte heap block
+
+Menu
+1. Count words
+2. Longest word
+3. Most frequent word
+4. Display word statistics
+5. Sort word statistics
+6. Search for a word
+7. Generate text summary
+8. Run custom linguistic analysis
+9. Memory address inspection
+10. Enter or paste a new paragraph
+11. Exit
+Choice (1-11): 
+Longest word: 'less-improved' (length: 13, count: 1)
+
+Menu
+1. Count words
+2. Longest word
+3. Most frequent word
+4. Display word statistics
+5. Sort word statistics
+6. Search for a word
+7. Generate text summary
+8. Run custom linguistic analysis
+9. Memory address inspection
+10. Enter or paste a new paragraph
+11. Exit
+Choice (1-11): 
+Most frequent word(s):
+'and' -> 12 occurrences (5.48% of text)
+
+Menu
+1. Count words
+2. Longest word
+3. Most frequent word
+4. Display word statistics
+5. Sort word statistics
+6. Search for a word
+7. Generate text summary
+8. Run custom linguistic analysis
+9. Memory address inspection
+10. Enter or paste a new paragraph
+11. Exit
+Choice (1-11): 
+Sort Word Statistics:
+1. Alphabetically (A to Z)
+2. By frequency (highest first)
+Sort order (1-2): Sorted 135 words by frequency.
+
+Menu
+1. Count words
+2. Longest word
+3. Most frequent word
+4. Display word statistics
+5. Sort word statistics
+6. Search for a word
+7. Generate text summary
+8. Run custom linguistic analysis
+9. Memory address inspection
+10. Enter or paste a new paragraph
+11. Exit
+Choice (1-11): 
+Word to search: Found 'life' -> 3 occurrence(s) at entry 00000139C036D2E0
+
+Menu
+1. Count words
+2. Longest word
+3. Most frequent word
+4. Display word statistics
+5. Sort word statistics
+6. Search for a word
+7. Generate text summary
+8. Run custom linguistic analysis
+9. Memory address inspection
+10. Enter or paste a new paragraph
+11. Exit
+Choice (1-11): 
+Word to search: Found 'less-improved' -> 1 occurrence(s) at entry 00000139C036E1D4
+
+Menu
+1. Count words
+2. Longest word
+3. Most frequent word
+4. Display word statistics
+5. Sort word statistics
+6. Search for a word
+7. Generate text summary
+8. Run custom linguistic analysis
+9. Memory address inspection
+10. Enter or paste a new paragraph
+11. Exit
+Choice (1-11): 
+Lexical Diversity Analysis
+--------------------------
+Formula: LDS = 100 * (0.65 * (V / N) + 0.35 * (H1 / V))
+Total words (N)         : 219
+Distinct words (V)      : 135
+Single-use words (H1)   : 105 (77.78% of vocabulary)
+Type-Token Ratio (V / N): 0.6164 (61.64%)
+Lexical Diversity Score : 67.29 / 100.00 (Moderate-high diversity)
+
+Menu
+1. Count words
+2. Longest word
+3. Most frequent word
+4. Display word statistics
+5. Sort word statistics
+6. Search for a word
+7. Generate text summary
+8. Run custom linguistic analysis
+9. Memory address inspection
+10. Enter or paste a new paragraph
+11. Exit
+Choice (1-11): 
+Text Summary
+--------------------------
+Student ID              : 1376251039
+Source                  : On the Origin of Species (Chapter XIV, pp. 489-490) by Charles Darwin (John Murray, 1859)
+Total words             : 219
+Distinct words          : 135
+Average word length     : 4.87 characters
+Longest word            : 'less-improved' (13 characters)
+Most frequent word      : 'and' (12 occurrences)
+Lexical Diversity Score : 67.29 / 100.00 (TTR: 61.64%, H1: 105 -> Moderate-high diversity)
+
+Menu
+1. Count words
+2. Longest word
+3. Most frequent word
+4. Display word statistics
+5. Sort word statistics
+6. Search for a word
+7. Generate text summary
+8. Run custom linguistic analysis
+9. Memory address inspection
+10. Enter or paste a new paragraph
+11. Exit
+Choice (1-11): Select wordStat index (0 to 134, Enter for 0): 
+Memory Inspection
+--------------------------
+Text buffer address   : 00000139C0367EB0
+Word statistics array : 00000139C036D0D0
+Selected word-stat    : 00000139C036D154 (index 3 -> 'a', count=6)
+
+What these addresses represent:
+1. 00000139C0367EB0 is the heap block holding the raw null-terminated text (1318/2048 bytes).
+2. 00000139C036D0D0 is the start of the dynamic struct wordStat array (256 slots, 44 bytes each).
+3. 00000139C036D154 is stats + 3, sitting 132 bytes past the start of the wordStat array.
+
+Menu
+1. Count words
+2. Longest word
+3. Most frequent word
+4. Display word statistics
+5. Sort word statistics
+6. Search for a word
+7. Generate text summary
+8. Run custom linguistic analysis
+9. Memory address inspection
+10. Enter or paste a new paragraph
+11. Exit
+Choice (1-11): 
+Source title/author (press Enter for 'Custom User Input'): Paste or type paragraph below (press Enter twice to finish):
+Note: word longer than 39 chars truncated to 'analog-to-digital-temperature-calibrati'
+Grew text buffer from 64 to 512 bytes (275 chars). Extracted 35 words (33 distinct).
+
+Menu
+1. Count words
+2. Longest word
+3. Most frequent word
+4. Display word statistics
+5. Sort word statistics
+6. Search for a word
+7. Generate text summary
+8. Run custom linguistic analysis
+9. Memory address inspection
+10. Enter or paste a new paragraph
+11. Exit
+Choice (1-11): 
+Idx    Word                                      Length   Count
+---------------------------------------------------------------
+0      sensor                                         6       3
+1      nodes                                          5       1
+2      don't                                          5       1
+3      allocate                                       8       1
+4      fixed                                          5       1
+5      buffers                                        7       1
+6      each                                           4       1
+7      reads                                          5       1
+8      real-time                                      9       1
+9      data                                           4       1
+10     filters                                        7       1
+11     noisy                                          5       1
+12     spikes                                         6       1
+13     and                                            3       1
+14     logs                                           4       1
+15     analog-to-digital-temperature-calibrati       39       1
+16     packets                                        7       1
+17     cleanly                                        7       1
+18     if                                             2       1
+19     a                                              1       1
+20     node                                           4       1
+21     isn't                                          5       1
+22     calibrated                                    10       1
+23     low-level                                      9       1
+24     pointer                                        7       1
+25     checks                                         6       1
+26     catch                                          5       1
+27     bad                                            3       1
+28     frames                                         6       1
+29     before                                         6       1
+30     memory                                         6       1
+31     fills                                          5       1
+32     up                                             2       1
+Distinct: 33 | Total words: 35 | Allocated slots: 64
+
+Menu
+1. Count words
+2. Longest word
+3. Most frequent word
+4. Display word statistics
+5. Sort word statistics
+6. Search for a word
+7. Generate text summary
+8. Run custom linguistic analysis
+9. Memory address inspection
+10. Enter or paste a new paragraph
+11. Exit
+Choice (1-11): 
+Text Summary
+--------------------------
+Student ID              : 1376251039
+Source                  : Embedded Lab Field Notes
+Total words             : 35
+Distinct words          : 33
+Average word length     : 6.43 characters
+Longest word            : 'analog-to-digital-temperature-calibrati' (39 characters)
+Most frequent word      : 'sensor' (3 occurrences)
+Truncated (>39 chars)   : 1 word(s)
+Lexical Diversity Score : 95.23 / 100.00 (TTR: 94.29%, H1: 32 -> High lexical diversity)
+
+Menu
+1. Count words
+2. Longest word
+3. Most frequent word
+4. Display word statistics
+5. Sort word statistics
+6. Search for a word
+7. Generate text summary
+8. Run custom linguistic analysis
+9. Memory address inspection
+10. Enter or paste a new paragraph
+11. Exit
+Choice (1-11): 
+Freed text buffer and word statistics array.

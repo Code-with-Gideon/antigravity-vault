@@ -1,0 +1,54 @@
+[1/5] Checking Bash syntax...
+[2/5] Testing threshold validation and protected process guards...
+[3/5] Testing system telemetry functions and sample health report...
+
+=== System Information ===
+Hostname         : GIDEON
+Operating System : Ubuntu 20.04.6 LTS
+Kernel Version   : 6.6.87.2-microsoft-standard-WSL2
+System Uptime    : up 2 hours, 58 minutes
+Current Time     : 2026-11-25 17:47:41 SAST
+Current CPU warning threshold is 80%. Enter new threshold (1-100, Enter to keep):
+=== CPU Utilization ===
+Current CPU Usage : 0.3% (Warning Threshold: 1%)
+
+Top 5 CPU-Consuming Processes:
+    PID USER     %CPU %MEM COMMAND
+    617 systemd+  1.0  0.2 redis-server
+   4727 root      0.3  0.1 systemd-udevd
+    248 root      0.2  1.2 containerd
+    367 root      0.1  2.1 dockerd
+      1 root      0.0  0.2 systemd
+Current Memory warning threshold is 80%. Enter new threshold (1-100, Enter to keep):
+=== Memory Utilization ===
+Total Memory      : 3733 MB
+Used Memory       : 566 MB
+Available Memory  : 3168 MB
+Utilization       : 15.2% (Warning Threshold: 50%)
+
+Top 5 Memory-Consuming Processes:
+    PID USER     %MEM %CPU COMMAND
+    367 root      2.1  0.1 dockerd
+    618 70        1.4  0.0 postgres
+    248 root      1.2  0.2 containerd
+    752 70        0.5  0.0 postgres
+    284 root      0.5  0.0 unattended-upgr
+Current Disk warning threshold is 85%. Enter new threshold (1-100, Enter to keep):
+=== Disk Space Utilization (Threshold: 50%) ===
+Filesystem      Size  Used Avail Use% Mounted on
+none            1.9G     0  1.9G   0% /usr/lib/modules/6.6.87.2-microsoft-standard-WSL2
+drivers         476G  297G  180G  63% /usr/lib/wsl/drivers
+/dev/sdd       1007G  4.7G  952G   1% /
+none            1.9G     0  1.9G   0% /usr/lib/wsl/lib
+rootfs          1.9G  2.7M  1.9G   1% /init
+none            1.9G   76K  1.9G   1% /mnt/wslg/versions.txt
+none            1.9G   76K  1.9G   1% /mnt/wslg/doc
+C:\             476G  297G  180G  63% /mnt/c
+[WARNING] Filesystem 'drivers' mounted at '/usr/lib/wsl/drivers' is at 63% (>= 50%)!
+[WARNING] Filesystem 'C:\' mounted at '/mnt/c' is at 63% (>= 50%)!
+Enter destination directory for health report (Enter for /mnt/c/Users/HP/Programming_C_Summative/Project2_Linux_System_Monitor/reports): Health report saved to: /tmp/tmp.FmfhSMQXro/rep/system_health_report_2026-11-25_17-47-42.txt
+[4/5] Testing unwritable directory handling...
+[5/5] Testing process search and safe child process termination...
+Enter PID of process to terminate: Target -> PID: 4810 | Owner: gideon | Command: sleep
+Are you sure you want to terminate PID 4810 (sleep)? [y/N]: Successfully sent SIGTERM to PID 4810 (sleep).
+[PASS] Project 2 Linux System Health Monitor tests succeeded.

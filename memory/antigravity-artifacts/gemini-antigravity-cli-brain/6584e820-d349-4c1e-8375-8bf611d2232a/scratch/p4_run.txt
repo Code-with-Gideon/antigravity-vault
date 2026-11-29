@@ -1,0 +1,205 @@
+Student ID: 1376251039 | Name: Erioluwa Gideon Olowoyo
+Project 4: Sales Transaction Processing and Analysis System
+No saved file at 'data/sales.bin'. Starting with an empty ledger.
+
+Sales Transaction Management System
+1.  Add New Transaction
+2.  Display All Transactions
+3.  Update Transaction
+4.  Delete Transaction
+5.  Process Sales Data (Function Pointers)
+6.  Filter Transactions (Callbacks)
+7.  Search Transactions
+8.  Sort Transactions (Manual Callback Sort)
+9.  Generate Sales Report
+10. Save Transactions (Binary or CSV)
+11. Load Transactions (Binary, CSV, or Samples)
+0.  Save and Exit
+Choice (0-11): 
+Load Transactions From:
+1. Binary File (default: data/sales.bin)
+2. CSV File (default: data/sales_export.csv)
+3. Load Built-in Sample Transactions (6 records)
+Option (1-3): Added 6 sample transaction(s). Active records: 6.
+
+Sales Transaction Management System
+1.  Add New Transaction
+2.  Display All Transactions
+3.  Update Transaction
+4.  Delete Transaction
+5.  Process Sales Data (Function Pointers)
+6.  Filter Transactions (Callbacks)
+7.  Search Transactions
+8.  Sort Transactions (Manual Callback Sort)
+9.  Generate Sales Report
+10. Save Transactions (Binary or CSV)
+11. Load Transactions (Binary, CSV, or Samples)
+0.  Save and Exit
+Choice (0-11): 
+Tx ID    Product Name                  Qty  Unit Price        Total Date        
+--------------------------------------------------------------------------------
+5001     Arduino Uno Kit                 4       24.50        98.00 2026-11-18  
+5002     DHT22 Sensor Pack              10        8.20        82.00 2026-11-19  
+5003     16x2 LCD Module                 6       12.00        72.00 2026-11-20  
+5004     Arduino Uno Kit                 2       24.50        49.00 2026-11-21  
+5005     Breadboard Jumper Kit          15        4.50        67.50 2026-11-22  
+5006     STM32 Dev Board                 3       38.00       114.00 2026-11-23  
+Total transactions: 6
+
+Sales Transaction Management System
+1.  Add New Transaction
+2.  Display All Transactions
+3.  Update Transaction
+4.  Delete Transaction
+5.  Process Sales Data (Function Pointers)
+6.  Filter Transactions (Callbacks)
+7.  Search Transactions
+8.  Sort Transactions (Manual Callback Sort)
+9.  Generate Sales Report
+10. Save Transactions (Binary or CSV)
+11. Load Transactions (Binary, CSV, or Samples)
+0.  Save and Exit
+Choice (0-11): 
+Process Sales Data (Function Pointer Dispatch):
+1. Calculate Total Revenue
+2. Calculate Average Transaction Value
+3. Identify Highest-Value Transaction
+4. Identify Lowest-Value Transaction
+5. Calculate Total Units Sold
+Select operation (1-5): Total Revenue: 482.50
+
+Sales Transaction Management System
+1.  Add New Transaction
+2.  Display All Transactions
+3.  Update Transaction
+4.  Delete Transaction
+5.  Process Sales Data (Function Pointers)
+6.  Filter Transactions (Callbacks)
+7.  Search Transactions
+8.  Sort Transactions (Manual Callback Sort)
+9.  Generate Sales Report
+10. Save Transactions (Binary or CSV)
+11. Load Transactions (Binary, CSV, or Samples)
+0.  Save and Exit
+Choice (0-11): 
+Process Sales Data (Function Pointer Dispatch):
+1. Calculate Total Revenue
+2. Calculate Average Transaction Value
+3. Identify Highest-Value Transaction
+4. Identify Lowest-Value Transaction
+5. Calculate Total Units Sold
+Select operation (1-5): Highest-Value Transaction: 114.00 (Tx #5006 - STM32 Dev Board, x3 on 2026-11-23)
+
+Sales Transaction Management System
+1.  Add New Transaction
+2.  Display All Transactions
+3.  Update Transaction
+4.  Delete Transaction
+5.  Process Sales Data (Function Pointers)
+6.  Filter Transactions (Callbacks)
+7.  Search Transactions
+8.  Sort Transactions (Manual Callback Sort)
+9.  Generate Sales Report
+10. Save Transactions (Binary or CSV)
+11. Load Transactions (Binary, CSV, or Samples)
+0.  Save and Exit
+Choice (0-11): 
+Filter Transactions (Callback Predicates):
+1. Above a specified sales amount
+2. Matching a product name
+3. Matching a transaction date (YYYY-MM-DD)
+Option (1-3): Show transactions above amount: 
+Matched 3 transaction(s):
+  Tx #5001 | Arduino Uno Kit      | Qty:    4 | Unit:    24.50 | Total:      98.00 | 2026-11-18
+  Tx #5002 | DHT22 Sensor Pack    | Qty:   10 | Unit:     8.20 | Total:      82.00 | 2026-11-19
+  Tx #5006 | STM32 Dev Board      | Qty:    3 | Unit:    38.00 | Total:     114.00 | 2026-11-23
+
+Sales Transaction Management System
+1.  Add New Transaction
+2.  Display All Transactions
+3.  Update Transaction
+4.  Delete Transaction
+5.  Process Sales Data (Function Pointers)
+6.  Filter Transactions (Callbacks)
+7.  Search Transactions
+8.  Sort Transactions (Manual Callback Sort)
+9.  Generate Sales Report
+10. Save Transactions (Binary or CSV)
+11. Load Transactions (Binary, CSV, or Samples)
+0.  Save and Exit
+Choice (0-11): 
+Sort Transactions Manually (Callback Comparators):
+1. Transaction ID (ascending)
+2. Product Name (A to Z)
+3. Total Transaction Amount
+Sort field (1-3): Order (1 = Ascending, 2 = Descending): Sorted 6 transactions successfully.
+
+Tx ID    Product Name                  Qty  Unit Price        Total Date        
+--------------------------------------------------------------------------------
+5006     STM32 Dev Board                 3       38.00       114.00 2026-11-23  
+5001     Arduino Uno Kit                 4       24.50        98.00 2026-11-18  
+5002     DHT22 Sensor Pack              10        8.20        82.00 2026-11-19  
+5003     16x2 LCD Module                 6       12.00        72.00 2026-11-20  
+5005     Breadboard Jumper Kit          15        4.50        67.50 2026-11-22  
+5004     Arduino Uno Kit                 2       24.50        49.00 2026-11-21  
+Total transactions: 6
+
+Sales Transaction Management System
+1.  Add New Transaction
+2.  Display All Transactions
+3.  Update Transaction
+4.  Delete Transaction
+5.  Process Sales Data (Function Pointers)
+6.  Filter Transactions (Callbacks)
+7.  Search Transactions
+8.  Sort Transactions (Manual Callback Sort)
+9.  Generate Sales Report
+10. Save Transactions (Binary or CSV)
+11. Load Transactions (Binary, CSV, or Samples)
+0.  Save and Exit
+Choice (0-11): 
+Sales Summary Report
+-------------------------------------------------------------
+Total Transactions        : 6
+Total Revenue             : 482.50
+Average Transaction Value : 80.42
+Highest Transaction       : 114.00 (Tx #5006, STM32 Dev Board)
+Lowest Transaction        : 49.00 (Tx #5004, Arduino Uno Kit)
+Total Product Units Sold  : 40
+Enter a product name to break down revenue (or Enter to skip): Product 'Arduino Uno Kit' Breakdown -> 2 tx, 6 units, Revenue: 147.00
+
+Sales Transaction Management System
+1.  Add New Transaction
+2.  Display All Transactions
+3.  Update Transaction
+4.  Delete Transaction
+5.  Process Sales Data (Function Pointers)
+6.  Filter Transactions (Callbacks)
+7.  Search Transactions
+8.  Sort Transactions (Manual Callback Sort)
+9.  Generate Sales Report
+10. Save Transactions (Binary or CSV)
+11. Load Transactions (Binary, CSV, or Samples)
+0.  Save and Exit
+Choice (0-11): 
+Save / Export Sales Format:
+1. Binary File (default: data/sales.bin)
+2. CSV File (default: data/sales_export.csv)
+Format (1-2): Enter path (Enter for data/sales_export.csv): Exported 6 transaction(s) to CSV 'data/sales_export.csv'.
+
+Sales Transaction Management System
+1.  Add New Transaction
+2.  Display All Transactions
+3.  Update Transaction
+4.  Delete Transaction
+5.  Process Sales Data (Function Pointers)
+6.  Filter Transactions (Callbacks)
+7.  Search Transactions
+8.  Sort Transactions (Manual Callback Sort)
+9.  Generate Sales Report
+10. Save Transactions (Binary or CSV)
+11. Load Transactions (Binary, CSV, or Samples)
+0.  Save and Exit
+Choice (0-11): 
+Saved 6 transaction(s) to 'data/sales.bin'.
+Freed transaction ledger memory. Exiting.
