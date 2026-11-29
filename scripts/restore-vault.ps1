@@ -8,8 +8,8 @@
 #>
 [CmdletBinding()]
 param(
-    [string]$VaultRoot = (Split-Path -Parent $PSScriptRoot),
-    [string]$TargetHome = $env:USERPROFILE,
+    [string]$VaultRoot = '',
+    [string]$TargetHome = '',
     [switch]$DryRun,
     [switch]$SkipUpstream,
     [switch]$Force
@@ -17,6 +17,14 @@ param(
 
 Set-StrictMode -Version Latest
 $ErrorActionPreference = 'Stop'
+
+if ([string]::IsNullOrWhiteSpace($VaultRoot)) {
+    $scriptDir = if (-not [string]::IsNullOrWhiteSpace($PSScriptRoot)) { $PSScriptRoot } else { Split-Path -Parent $MyInvocation.MyCommand.Path }
+    $VaultRoot = Split-Path -Parent $scriptDir
+}
+if ([string]::IsNullOrWhiteSpace($TargetHome)) {
+    $TargetHome = $env:USERPROFILE
+}
 
 function Write-Step {
     param([string]$Msg, [string]$Tag = 'INFO')

@@ -7,12 +7,17 @@
 #>
 [CmdletBinding()]
 param(
-    [string]$VaultRoot = (Split-Path -Parent $PSScriptRoot),
+    [string]$VaultRoot = '',
     [switch]$DryRun
 )
 
 Set-StrictMode -Version Latest
 $ErrorActionPreference = 'Stop'
+
+if ([string]::IsNullOrWhiteSpace($VaultRoot)) {
+    $scriptDir = if (-not [string]::IsNullOrWhiteSpace($PSScriptRoot)) { $PSScriptRoot } else { Split-Path -Parent $MyInvocation.MyCommand.Path }
+    $VaultRoot = Split-Path -Parent $scriptDir
+}
 
 $cfgPath = Join-Path $VaultRoot 'vault-config.json'
 if (-not (Test-Path -LiteralPath $cfgPath)) {
@@ -28,7 +33,7 @@ if (-not (Test-Path -LiteralPath $syncScript)) {
     throw "Missing sync script at $syncScript"
 }
 
-$argLine = "-NoProfile -NonInteractive -WindowStyle Hidden -ExecutionPolicy Bypass -File `"$syncScript`""
+$argLine = "-NoProfile -NonInteractive -WindowStyle Hidden -ExecutionPolicy Bypass -File `"$syncScript`" -VaultRoot `"$VaultRoot`""
 
 if ($DryRun) {
     Write-Output "[DRY-RUN] Would register Scheduled Task '$taskName'"

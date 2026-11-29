@@ -12,14 +12,23 @@
 #>
 [CmdletBinding()]
 param(
-    [string]$VaultRoot = (Split-Path -Parent $PSScriptRoot),
-    [string]$UserHome = $env:USERPROFILE,
+    [string]$VaultRoot = '',
+    [string]$UserHome = '',
     [switch]$NoPush,
     [switch]$ForceAlertTest
 )
 
 Set-StrictMode -Version Latest
 $ErrorActionPreference = 'Stop'
+
+# Resolve paths after param() because PowerShell 5.1 leaves $PSScriptRoot empty during param binding under -File.
+if ([string]::IsNullOrWhiteSpace($VaultRoot)) {
+    $scriptDir = if (-not [string]::IsNullOrWhiteSpace($PSScriptRoot)) { $PSScriptRoot } else { Split-Path -Parent $MyInvocation.MyCommand.Path }
+    $VaultRoot = Split-Path -Parent $scriptDir
+}
+if ([string]::IsNullOrWhiteSpace($UserHome)) {
+    $UserHome = $env:USERPROFILE
+}
 
 # ---- Utility Helpers ----
 
@@ -601,8 +610,8 @@ try {
         foreach ($cDir in $convDirs) {
             if ($cDir.Name -eq 'tempmediaStorage') { continue }
             try {
-                $mdFiles = Get-ChildItem -LiteralPath $cDir.FullName -File -ErrorAction Stop |
-                    Where-Object { ($_.Extension -in @('.md', '.txt', '.mmd')) -and ($_.Length -le 5MB) }
+                $mdFiles = @(Get-ChildItem -LiteralPath $cDir.FullName -File -ErrorAction Stop |
+                    Where-Object { ($_.Extension -in @('.md', '.txt', '.mmd')) -and ($_.Length -le 5MB) })
                 foreach ($mf in $mdFiles) {
                     $dstDir = Join-Path (Join-Path $artDstRoot $sourceTag) $cDir.Name
                     if (-not (Test-Path -LiteralPath $dstDir)) {
@@ -610,6 +619,19 @@ try {
                     }
                     Copy-Item -LiteralPath $mf.FullName -Destination (Join-Path $dstDir $mf.Name) -Force
                     $copiedArtifacts++
+                }
+                $scratchDir = Join-Path $cDir.FullName 'scratch'
+                if (Test-Path -LiteralPath $scratchDir -PathType Container) {
+                    $scratchMd = @(Get-ChildItem -LiteralPath $scratchDir -File -ErrorAction SilentlyContinue |
+                        Where-Object { ($_.Extension -in @('.md', '.txt', '.mmd')) -and ($_.Length -le 5MB) })
+                    foreach ($sf in $scratchMd) {
+                        $dstScratch = Join-Path (Join-Path (Join-Path $artDstRoot $sourceTag) $cDir.Name) 'scratch'
+                        if (-not (Test-Path -LiteralPath $dstScratch)) {
+                            New-Item -ItemType Directory -Path $dstScratch -Force | Out-Null
+                        }
+                        Copy-Item -LiteralPath $sf.FullName -Destination (Join-Path $dstScratch $sf.Name) -Force
+                        $copiedArtifacts++
+                    }
                 }
             }
             catch [System.UnauthorizedAccessException] {

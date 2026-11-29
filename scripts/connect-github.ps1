@@ -8,12 +8,17 @@
 param(
     [Parameter(Mandatory = $true)]
     [string]$RepoUrl,
-    [string]$VaultRoot = (Split-Path -Parent $PSScriptRoot),
+    [string]$VaultRoot = '',
     [switch]$SkipSchedule
 )
 
 Set-StrictMode -Version Latest
 $ErrorActionPreference = 'Stop'
+
+if ([string]::IsNullOrWhiteSpace($VaultRoot)) {
+    $scriptDir = if (-not [string]::IsNullOrWhiteSpace($PSScriptRoot)) { $PSScriptRoot } else { Split-Path -Parent $MyInvocation.MyCommand.Path }
+    $VaultRoot = Split-Path -Parent $scriptDir
+}
 
 if ($RepoUrl -notmatch '^(https://github\.com/[^/\s]+/[^/\s]+(\.git)?|git@github\.com:[^/\s]+/[^/\s]+(\.git)?)$') {
     throw "Invalid GitHub repository URL: $RepoUrl"
