@@ -331,3 +331,10 @@ logo workflow leaves at the provider default.
 
 **Bundled sub-skills:** brand, design-system, ui-styling
 **Related Skills:** ui-ux-pro-max
+
+## UI Rules Brand Governance (uirules.com)
+
+Apply the core brand-enforcement discipline from `https://uirules.com/` across all UI, web, and brand deliverables:
+- **Zero Generic AI Defaults:** Never ship familiar dark indigo gradients, glowing neon cards, or decorative chrome when the brand system calls for clean flat surfaces and real product tokens.
+- **Tokens + Usage Rules Together:** Pull directly from existing CSS variables, Figma tokens, or `DESIGN.md`, and reserve the primary brand color strictly for the main action and active states.
+- **One Icon Set & Plain Action Copy:** Use one consistent icon library per product, keep form labels visible, name buttons after exact outcomes, and verify WCAG AA contrast (>= 4.5:1) plus visible keyboard focus on every interactive control.

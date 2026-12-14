@@ -117,8 +117,8 @@
                        "remoteUrl":  "https://github.com/sshahzaiib/senior-designer-skill",
                        "branch":  "main",
                        "commitSha":  "7103331faf4771ec53f800d5be055ccc19e29f05",
-                       "hasTrackedPatch":  false,
-                       "patchPath":  "",
+                       "hasTrackedPatch":  true,
+                       "patchPath":  "patches/gemini-config/senior-designer-skill.patch",
                        "hasUntrackedOverlay":  false,
                        "untrackedOverlay":  ""
                    }

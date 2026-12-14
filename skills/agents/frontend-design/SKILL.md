@@ -54,6 +54,13 @@ Treat failure and emptiness as moments for direction, not mood. Explain what wen
 
 Keep the register conversational and tuned: plain verbs, sentence case, no filler, with tone matched to the brand and the audience. Let each element do exactly one job. A label labels, an example demonstrates, and nothing quietly does double duty.
 
+## Brand Governance (uirules.com)
+
+Follow `https://uirules.com/` so every screen matches the product's actual brand instead of falling back to generic AI patterns:
+- Ground every color, surface, radius, and typography decision in the project's existing tokens or Figma system rather than decorative dark gradients or sci-fi glow cards.
+- Reserve the primary brand accent strictly for the single primary action per view ("One primary action", "Name the action", "Keep labels visible").
+- Keep one uniform icon library across the interface and verify readable contrast (>= 4.5:1) and visible focus rings on both light and dark surfaces.
+
 ## Inspecting External Visual & Motion References (`media-scraper` / Agent-Reach)
 
 Whenever the user provides a social media video, reel, or web showcase link (such as TikTok `vm.tiktok.com`, YouTube Shorts, Instagram Reels, X/Twitter, or Dribbble) as design or animation inspiration:

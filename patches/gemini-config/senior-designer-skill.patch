@@ -1,0 +1,20 @@
+diff --git a/SKILL.md b/SKILL.md
+index 49ed8d0..cce122c 100644
+--- a/SKILL.md
++++ b/SKILL.md
+@@ -49,6 +49,15 @@ SwiftUI additions:
+ - Only build what is asked — no unrequested features, screens, dark mode, or auth.
+ - Stop and ask before: adding any dependency, deleting any file, or changing approved design tokens.
+ 
++## UI Rules Governance (uirules.com Integration)
++
++Follow the five brand-governance standards from `https://uirules.com/` so outputs match the product's actual design system instead of generic AI defaults:
++1. **Real Brand System First:** Read existing CSS tokens, Figma frames, or `DESIGN.md` before styling any section. Never fall back to dark sci-fi backgrounds or decorative gradients when the brand canvas is light and flat.
++2. **Reserve Primary Color for Primary Action:** A brand token tells you which color exists; a UI rule restricts it to the single highest-priority action and active state per screen.
++3. **One Consistent Icon Set:** Stick strictly to the repository's chosen icon library (for example, `lucide-react` at uniform stroke weight); never mix icon styles.
++4. **Visible Labels & Specific Action Copy:** Keep labels visible (never placeholder-only), name controls after what happens next ("Save changes", "Test alert sequence"), and cut generic marketing filler.
++5. **Enforced Accessibility:** Verify >= 4.5:1 text contrast, visible keyboard focus, >= 44px touch targets, and clear state feedback not carried by color alone.
++
+ ## PHASE 1 — Research before pixels (Double Diamond, Design Council 2005)
+ 
+ 1. Define the problem and user before any solution (Hall; Buxton). State: who the user is, context of use (one-handed commute? desk power-user?), their goal — design to goals and mental models, not feature lists (Cooper; Norman).
