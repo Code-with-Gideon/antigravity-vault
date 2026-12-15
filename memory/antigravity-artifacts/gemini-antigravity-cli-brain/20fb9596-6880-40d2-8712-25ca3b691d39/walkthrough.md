@@ -38,27 +38,30 @@ This pass rebuilt the landing hero and top announcement bar on branch `Sprint-6`
    - Updated the 3 desktop callout lines (`Accident Detection`, `Data Analytics`, `Emergency Response`) so they rest as subtle blue anchor dots on the hardware and smoothly reveal on hover or while full X-ray is active.
    - Left every other landing section untouched.
 
+7. **Minimal Mobile Hero & Auto-Expiring Luxury Winter Decor:**
+   - Removed the 3-dot feature row (`hero-feature-chips`) on mobile and reordered the stacked mobile Hero in [HeroSection.tsx](file:///C:/Users/HP/Desktop/L-Guard/LGuard-codeXtreme25/frontend/src/features/landing/components/HeroSection.tsx) and [landing-hero.css](file:///C:/Users/HP/Desktop/L-Guard/LGuard-codeXtreme25/frontend/src/shared/styles/landing-hero.css) so the bold slogan (`Because a / minute can / SAVE A LIFE`) leads at a larger size (`39.75px` on `375px`), followed by a balanced 2-line subtitle (`"Real-time crash alerts and emergency response."`), the unobstructed L-Guard hardware, and the full-size `GET STARTED` CTA sitting cleanly in the bottom thumb zone (replacing the 3-dots). Desktop keeps the exact two-column Figma alignment.
+   - Added an auto-expiring seasonal gate (`Dec 1 to Jan 5`, overrideable in one line) in [seasonal.ts](file:///C:/Users/HP/Desktop/L-Guard/LGuard-codeXtreme25/frontend/src/shared/config/seasonal.ts).
+   - Added a lightweight non-interactive `<canvas>` snowfall layer ([SeasonalSnowCanvas.tsx](file:///C:/Users/HP/Desktop/L-Guard/LGuard-codeXtreme25/frontend/src/shared/components/SeasonalSnowCanvas.tsx): 24-30 soft tiny flakes on desktop, 10 on mobile, auto-pauses when tab is hidden or under `prefers-reduced-motion`) and a thin draped desktop navbar wire with 20 warm-champagne-gold and icy-white micro-twinkle lights ([WinterNavbarGarland.tsx](file:///C:/Users/HP/Desktop/L-Guard/LGuard-codeXtreme25/frontend/src/shared/components/WinterNavbarGarland.tsx)), wired via [PublicTaskbar.tsx](file:///C:/Users/HP/Desktop/L-Guard/LGuard-codeXtreme25/frontend/src/features/public-site/components/PublicTaskbar.tsx) and [public-chrome.css](file:///C:/Users/HP/Desktop/L-Guard/LGuard-codeXtreme25/frontend/src/shared/styles/public-chrome.css).
+
 ## Visual Verification
 
 ````carousel
-![Desktop 1920x1080 hero at rest with box-free physical side switch arrows and subtle anchor dots](C:/Users/HP/.gemini/antigravity-cli/brain/20fb9596-6880-40d2-8712-25ca3b691d39/hero-1920-rest.png)
+![Desktop 1920x1080 hero with Luxury Winter navbar micro-lights and sparse falling snow](C:/Users/HP/.gemini/antigravity-cli/brain/20fb9596-6880-40d2-8712-25ca3b691d39/winter-desktop-1920.png)
 <!-- slide -->
-![Desktop 1920x1080 hero on hover showing circular X-ray loupe plus the 3 approved feature callouts](C:/Users/HP/.gemini/antigravity-cli/brain/20fb9596-6880-40d2-8712-25ca3b691d39/hero-1920-hover.png)
+![Desktop 1920x1080 hero on hover showing circular X-ray loupe plus the 3 approved feature callouts under snowfall](C:/Users/HP/.gemini/antigravity-cli/brain/20fb9596-6880-40d2-8712-25ca3b691d39/winter-desktop-1920-hover.png)
 <!-- slide -->
 ![Desktop 1920x1080 hero after clicking the box-free physical side switch to lock full X-ray ON](C:/Users/HP/.gemini/antigravity-cli/brain/20fb9596-6880-40d2-8712-25ca3b691d39/hero-1920-xray.png)
 <!-- slide -->
-![Mobile 375x812 hero at rest with side switch arrows and clean 3-feature row](C:/Users/HP/.gemini/antigravity-cli/brain/20fb9596-6880-40d2-8712-25ca3b691d39/hero-mobile-rest.png)
+![Minimal mobile 375x812 hero with bold slogan, 2-line subtitle, unobstructed hardware, and bottom thumb-zone CTA](C:/Users/HP/.gemini/antigravity-cli/brain/20fb9596-6880-40d2-8712-25ca3b691d39/winter-mobile-375.png)
 <!-- slide -->
-![Mobile 375x812 hero after tapping the box-free physical side switch to open full X-ray](C:/Users/HP/.gemini/antigravity-cli/brain/20fb9596-6880-40d2-8712-25ca3b691d39/hero-mobile-xray.png)
+![Minimal mobile 375x812 hero after tapping the box-free physical side switch to open full X-ray](C:/Users/HP/.gemini/antigravity-cli/brain/20fb9596-6880-40d2-8712-25ca3b691d39/winter-mobile-375-xray.png)
 ````
 
 ## Checks Passed
 
-- `npm run build` (`tsc && vite build`): exited 0 cleanly in 36.92s (`LandingPage` chunk `10.02 kB` gzip).
-- Fixed the React `StrictMode` dev-server lockup (`rafIdRef.current = null` in cleanup) and verified live against `http://localhost:5173` (dev server with `StrictMode` active) across desktop (`1920x1080`: rest, hover loupe + callouts, switch toggle ON, switch toggle OFF) and mobile (`375x812` touch: rest, switch tap ON, switch tap OFF):
-  - `failedAssets`: `0`, `consoleErrors`: `0`, `overflowX`: `false` on every viewport.
-  - `hero-switch-core` & `hero-xray-switch` computed styles verified across every state: `border: 0px`, `boxShadow: none`, `backgroundColor: rgba(0, 0, 0, 0)` (zero visible rectangle).
-  - `desktop-1920-hover` (live `localhost:5173`): `revealed: true`, `loupeVisible: true`, `xrayR: 172.5px`, all 3 approved callouts at `opacity: 1`, zero material labels.
-  - `desktop-1920-xray` (live `localhost:5173`): `revealed: true`, `xrayOn: true`, `loupeVisible: false`, `switchPressed: "true"` (locked ON cleanly after mouse leaves).
-  - `mobile-375-xray` (live `localhost:5173`): `xrayOn: true`, `loupeVisible: false`, `switchPressed: "true"`, `xrayR: 386.8px` (clean tap toggle with no stuck hover lens).
+- `npm run build` (`tsc && vite build`): exited 0 cleanly in 36.26s (`LandingPage` chunk `9.97 kB` gzip).
+- Live Playwright verification against `http://localhost:5173` (`React.StrictMode` active) across `1920x1080` (rest + hover X-ray), `1440x900`, `375x812` (minimal rest + tap X-ray), and `320x568`:
+  - `failedAssets`: `0`, `consoleErrors`: `0`, `overflowX`: `false` on every viewport (including `320px`).
+  - `desktop1920`: `garlandVisible: true`, `bulbCount: 20`, `snowPointerEvents: "none"`, hover X-ray loupe `174.6px` works without interference.
+  - `mobile375`: `garlandVisible: false`, `chipsCount: 0`, `mobileDescVisible: true` (2 balanced lines, `44px` tall), `headlineFontSize: 39.75px`, CTA `bottom: 646px` (fits cleanly above `812px` fold in the thumb zone), tap X-ray opens cleanly (`414.1px`).
 - Zero em-dashes verified across all modified files.
