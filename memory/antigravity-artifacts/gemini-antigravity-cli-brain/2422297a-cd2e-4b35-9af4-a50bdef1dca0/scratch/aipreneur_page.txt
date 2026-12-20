@@ -1,0 +1,170 @@
+Title: The prize for Africa's most promising AI founders
+
+URL Source: https://www.aiscafrica.org/aipreneur-prize
+
+Markdown Content:
+Africa AiPreneur Prize
+
+For registered African AI companies with a product in the market and revenue or traction. Apply in English or French.
+
+Applications close on 22 January 2027
+
+Total prizes$900,000
+
+Grand Prize$200,000 cash
+
+Runner-up$50,000 cash
+
+8 other finalists$10,000 cash each
+
+**Grand Finale** in Kigali, 22 March 2027.
+
+Founding Technology Partner: Cassava Technologies
+
+The Africa AiPreneur Prize is a flagship annual competition powered by Cassava Technologies and AISCA. Cassava Technologies is an open platform where Africa’s AI builders build and grow on African infrastructure. AISCA is a catalyst for Africa’s AI ecosystem, providing compute grants and skills. Together, they find and reward the most compelling AI entrepreneurs on the continent, connect them to the compute, capital and networks they need to grow, and make Africa’s AI ambition visible to the world.
+
+Ten finalists pitch live to a senior panel in Kigali on 22 March 2027. The winner and runner-up are announced on the day.
+
+$200,000 cash
+
+### Grand Prize
+
+Cash award plus $100,000 in compute, with mentorship and market exposure.
+
+$50,000 cash
+
+### Runner-up
+
+Cash award plus $50,000 in Cassava tokens.
+
+$10,000 cash
+
+### 8 other finalists
+
+Each finalist company receives a cash award plus $50,000 in Cassava tokens. All 10 finalists pitch live in Kigali, with flights and accommodation covered for two team members per finalist company, plus a certificate of participation.
+
+Cash awards are paid in milestones against a business plan agreed after the finale.
+
+Eligibility
+
+## Who can apply
+
+AI companies registered in Africa, with a product in the market.
+
+Legally registered in an African country. Unregistered ventures and informal projects are not eligible.
+
+Past MVP, with a live product or active pilot in the market.
+
+Earning revenue, or showing clear, documented user traction. Idea-stage and pre-product teams are not eligible.
+
+AI is a substantive part of the product or service, not a side feature.
+
+Operations based mainly on the African continent.
+
+Africans in the diaspora and non-Africans developing solutions on the continent are eligible to apply. At least 50% of the leadership team is African (including the diaspora) or based in Africa.
+
+Apply in English or French.
+
+[Apply now](https://form.myjotform.com/263364313886060)Applications close on 22 January 2027
+
+Diaspora and global talent
+
+## Building for Africa from anywhere
+
+You don't have to live on the continent to compete. Diaspora innovators and researchers whose AI work serves African markets are welcome, as long as the venture itself is anchored in Africa.
+
+### Diaspora founders
+
+Africans living abroad can apply with a company registered in an African country whose operations are based mainly on the continent.
+
+### Researchers abroad
+
+Researchers outside Africa whose AI work is built for African markets can apply once that work sits in an eligible company: registered in Africa, past MVP, with a live product or pilot.
+
+### Founders building for Africa
+
+Non-African founders developing AI solutions on the continent can apply when at least 50% of the leadership team is African (including the diaspora) or based in Africa.
+
+### What still applies
+
+*   Company legally registered in an African country
+*   Operations based mainly on the African continent
+*   At least 50% of the leadership team African (including the diaspora) or based in Africa
+*   Past MVP, with a live product or pilot
+
+The prize is open to every sector. These eight get active outreach, because African data and institutional context decide whether a solution works.
+
+### Government and public services
+
+Public finance management, customs, civil registration, land management, public safety, business registration
+
+### Healthcare and life sciences
+
+Diagnostics, disease surveillance, clinical decision support
+
+### Agriculture and food security
+
+Yield forecasting, pest detection, market linkage
+
+### Education and skills
+
+Adaptive learning, skills matching, assessment automation
+
+### Financial inclusion
+
+Credit scoring, fraud prevention, regulatory compliance
+
+### Climate and environment
+
+Risk modelling, land use monitoring, early warning systems
+
+### Social protection
+
+Beneficiary targeting, fraud detection, programme monitoring
+
+### Languages and creative sector
+
+African-language AI, creative tools, cultural preservation
+
+1.   15 December 2026 Prize announced, applications open
+2.   22 January 2027 Applications close
+3.   23 February 2027 10 finalists announced
+4.   22 March 2027 Grand Finale, Kigali
+
+1.   Your company must be past MVP, with AI at the core of the product.
+
+2.   Company registration, evidence of revenue or traction, and answers to five questions on data, bias and responsible AI.
+
+3.   Complete the online form in English or French.
+
+Can I apply in French?
+Yes. Applications are accepted in English and French.
+
+Do I need revenue?
+You need revenue, or clear and documented user traction.
+
+Does the whole team need to be African?
+No. At least half of the leadership team must be African or Africa-based.
+
+I'm part of the African diaspora. Can I apply?
+Yes. Diaspora founders are welcome, provided the company is registered in an African country and operates mainly on the continent.
+
+I'm a researcher based outside Africa. Is my work eligible?
+Yes, if your AI work targets African markets and sits in a company that meets the criteria: registered in Africa, past MVP, with a live product or pilot.
+
+Do diaspora team members count towards the leadership requirement?
+Yes. At least 50% of the leadership team must be African (including the diaspora) or based in Africa.
+
+How is the prize money paid?
+In milestones, against a business plan agreed after the finale.
+
+Are finalists' travel costs covered?
+Yes. Flights and accommodation in Kigali are covered for two team members per finalist company.
+
+## Applications close on 22 January 2027
+
+[Apply now](https://form.myjotform.com/263364313886060)
+
+AISCA brings compute, capacity and community together in one institution, working towards 25,000 AI-Native Innovators. [About AISCA](https://www.aiscafrica.org/about)
+
+Questions about the prize: [aipreneur@aiscafrica.org](mailto:aipreneur@aiscafrica.org)

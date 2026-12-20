@@ -1,0 +1,88 @@
+Title: From AI Consumers to AI Creators
+
+URL Source: https://www.aiscafrica.org/
+
+Markdown Content:
+[Video 5](https://www.aiscafrica.org/videos/revised-video-hero.mp4)
+
+Equipping a generation with the skills, infrastructure, and support to build Africa's AI future.
+
+## Africa is ready to build
+
+A generation of researchers, innovators and creators is rising to shape what comes next.
+
+## AISCA exists to close the gaps in Africa's AI frontier
+
+Africa still has limited access to the infrastructure needed to build and scale AI solutions.
+
+Millions of marginalized youth are structurally excluded from the AI economy.
+
+Global AI platforms use less than 0.02% African data, leaving our continent underrepresented.
+
+Innovators are often constrained by high infrastructure and scaling costs before they can grow.
+
+African AI research rarely translates into commercial products or real-world solutions, limiting its economic and societal impact.
+
+The absence of a harmonized AI policy framework across Africa slows collaboration, investment, and large-scale innovation.
+
+## Our Goal: To catalyze Africa’s AI future at scale
+
+![Image 1: Young woman working on a tablet](https://www.aiscafrica.org/images/impact-1.png)
+
+1 Million
+
+Youth skilled
+
+400,000
+
+Jobs enabled
+
+25,000
+
+AI-native innovators empowered
+
+10,000
+
+AI researchers supported
+
+10 Million
+
+People downstream empowered to adopt AI tools
+
+Compute for Good
+
+## Technology that powers  
+possibility
+
+AISCA provides sovereign computing infrastructure that enables innovators to train models, develop solutions, and scale their ideas on the continent. Built for performance, designed for African innovation.
+
+Through our Founding Technology Partner, Cassava Technologies, AISCA is establishing the infrastructure required to support AI development at scale, enabling learners, researchers, and innovators to build and grow within Africa’s digital ecosystem.
+
+Why It Matters
+
+Faster innovation Reduced barriers to building Stronger local ownership
+
+[](https://www.aiscafrica.org/programmes#community)![Image 2: Community](https://www.aiscafrica.org/images/research.jpg)
+
+### Community
+
+Collaboration and Connection
+
+The AISCA Community brings Africa’s AI ecosystem together. In our 10 priority countries, AISCA Houses and Studios are physical anchors: they spot talent, support future innovators, convene stakeholders and coordinate the ecosystem. NextWork, our virtual community, extends this work across the continent.
+
+[Join NextWork](https://nextwork.aiscafrica.org/)
+
+[Video 6](https://www.aiscafrica.org/videos/aisca-background-video.mp4)
+
+## Empowerment looks different for everyone
+
+### Innovators
+
+**Build what matters with structured support**Apply for technical assistance, mentorship, and pathways to scale your solutions.
+
+[Apply for Grant](https://grants.test.aiscafrica.org/)
+### For Researchers
+
+**Turn insight into impact**Advance your research into real-world solutions and scalable ventures.
+
+[Apply for Grant](https://grants.test.aiscafrica.org/)
